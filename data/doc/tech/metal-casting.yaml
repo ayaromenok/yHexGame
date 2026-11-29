@@ -1,0 +1,19 @@
+name: Metal Casting
+slug: metal-casting
+era: Renaissance Era
+science_cost:
+  vanilla: 660
+  gathering_storm: 730
+eureka: Own 2 Crossbowmen
+infrastructure_units:
+- Bombard
+- Pike and Shot
+- Carolean
+leads_to:
+- Economics
+- Ballistics
+requires:
+- Gunpowder
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/metal-casting.png

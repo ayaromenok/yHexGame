@@ -1,0 +1,17 @@
+name: Sailing
+slug: sailing
+era: Ancient Era
+science_cost: 50
+eureka: Found a city on the Coast
+infrastructure_units:
+- Fishing Boats
+- Galley
+- Viking Longship
+- Bireme
+other_unlocks: Allows embarking Builders
+leads_to:
+- Shipbuilding
+- Celestial Navigation
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/sailing.png

@@ -1,0 +1,10 @@
+name: Predictive Systems
+slug: predictive-systems
+era: Future Era
+science_cost: 2200 or 2300
+eureka: Boost through Spy
+other_effects: Offshore Wind Farm +1 Production to Quarries, Oil Wells and Offshore
+  Oil Rigs.
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/predictive-systems.png

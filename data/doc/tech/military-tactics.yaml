@@ -1,0 +1,18 @@
+name: Military Tactics
+slug: military-tactics
+era: Medieval Era
+science_cost: 300
+eureka: Kill a unit with a Spearman
+infrastructure_units:
+- Huey Teocalli
+- Pikeman
+- Berserker
+- Khevsur
+- Impi
+leads_to:
+- Mass Production
+requires:
+- Mathematics
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/military-tactics.png

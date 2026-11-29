@@ -1,0 +1,16 @@
+name: Future Tech
+slug: future-tech
+era: Future Era
+science_cost: 2600
+other_effects: +5% Production for city projects.
+requires:
+- Offworld Mission
+gathering_storm: true
+rise_and_fall: false
+notes:
+- Also listed under the Information Era (2500 Science, no Gathering Storm); with Gathering
+  Storm it appears in the Future Era.
+- 'Information Era listing (pre-GS): 2500 Science, None Eureka, ''Can be completed
+  multiple times, increasing your points towards the Score Victory (GS) +5% Production
+  to city projects each time it is completed''.'
+icon: ./icons/future-tech.png

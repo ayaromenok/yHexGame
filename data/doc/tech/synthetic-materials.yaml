@@ -1,0 +1,20 @@
+name: Synthetic Materials
+slug: synthetic-materials
+era: Atomic Era
+science_cost:
+  vanilla: 1580
+  gathering_storm: 1660
+eureka: Build 2 Aerodromes
+infrastructure_units:
+- Geothermal Plant
+- Biosphère
+- Helicopter
+other_unlocks: +1 (GS +2) Gold on Camps
+leads_to:
+- Composites
+- Stealth Technology
+requires:
+- Plastics
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/synthetic-materials.png

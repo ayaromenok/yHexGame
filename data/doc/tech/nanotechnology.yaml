@@ -1,0 +1,11 @@
+name: Nanotechnology
+slug: nanotechnology
+era: Information Era
+science_cost: 2155
+eureka: Build an Aluminum Mine
+other_unlocks: Launch Mars Hydroponics (Vanilla and R&F) Launch Mars Colony GS
+requires:
+- Composites
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/nanotechnology.png

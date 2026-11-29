@@ -1,0 +1,24 @@
+name: Military Science
+slug: military-science
+era: Industrial Era
+science_cost:
+  vanilla: 845
+  gathering_storm: 930
+eureka: Kill a unit with a Knight
+infrastructure_units:
+- Military Academy
+- Line Infantry
+- Redcoat
+- Garde Impériale
+- Cavalry
+- Cossack
+- Huszár
+- Llanero
+leads_to:
+- Rifling
+requires:
+- Printing
+- Siege Tactics
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/military-science.png

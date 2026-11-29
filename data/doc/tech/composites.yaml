@@ -1,0 +1,16 @@
+name: Composites
+slug: composites
+era: Information Era
+science_cost: 1850
+eureka: Own 3 Tanks
+infrastructure_units:
+- Wind Farm
+- Modern Armor
+- Modern AT
+leads_to:
+- Nanotechnology
+requires:
+- Synthetic Materials
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/composites.png

@@ -1,0 +1,18 @@
+name: Economics
+slug: economics
+era: Industrial Era
+science_cost:
+  vanilla: 970
+  gathering_storm: 1070
+eureka: Build 2 Banks
+infrastructure_units:
+- Stock Exchange
+- Big Ben
+leads_to:
+- Replaceable Parts
+requires:
+- Metal Casting
+- Scientific Theory
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/economics.png

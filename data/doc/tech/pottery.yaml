@@ -1,0 +1,16 @@
+name: Pottery
+slug: pottery
+era: Ancient Era
+science_cost: 25
+eureka: None
+infrastructure_units:
+- Granary
+- Mekewap
+- Great Bath
+other_unlocks: Allows harvesting Maize, Rice, Wheat
+leads_to:
+- Writing
+- Irrigation
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/pottery.png

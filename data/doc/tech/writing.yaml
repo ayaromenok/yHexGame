@@ -1,0 +1,18 @@
+name: Writing
+slug: writing
+era: Ancient Era
+science_cost: 50
+eureka: Meet another civilization
+infrastructure_units:
+- Campus
+- Library
+- Seowon
+- Observatory
+- Etemenanki
+leads_to:
+- Currency
+requires:
+- Pottery
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/writing.png

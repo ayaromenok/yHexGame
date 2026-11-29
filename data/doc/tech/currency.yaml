@@ -1,0 +1,18 @@
+name: Currency
+slug: currency
+era: Classical Era
+science_cost: 120
+eureka: Make a Trade Route
+infrastructure_units:
+- Commercial Hub
+- Suguba
+- Market
+- Sukiennice
+leads_to:
+- Mathematics
+- Apprenticeship
+requires:
+- Writing
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/currency.png

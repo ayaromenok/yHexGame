@@ -1,0 +1,16 @@
+name: Irrigation
+slug: irrigation
+era: Ancient Era
+science_cost: 50
+eureka: Farm a resource
+infrastructure_units:
+- Plantation
+- Stepwell
+- Palgum
+- Hanging Gardens
+other_unlocks: Allows clearing Marsh and harvesting Bananas
+requires:
+- Pottery
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/irrigation.png

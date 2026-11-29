@@ -1,0 +1,21 @@
+name: Apprenticeship
+slug: apprenticeship
+era: Medieval Era
+science_cost: 300
+eureka: Build 3 Mines
+infrastructure_units:
+- Industrial Zone
+- Hansa
+- Workshop
+- Man-At-Arms
+other_unlocks: +1 Production on Mines
+leads_to:
+- Education
+- Gunpowder
+- Stirrups
+requires:
+- Currency
+- Horseback Riding
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/apprenticeship.png

@@ -1,0 +1,20 @@
+name: Scientific Theory
+slug: scientific-theory
+era: Industrial Era
+science_cost:
+  vanilla: 845
+  gathering_storm: 930
+eureka: Have The Enlightenment civic
+infrastructure_units:
+- Oxford University
+other_unlocks: Allows Research Agreements +1 Food on Plantations
+leads_to:
+- Economics
+- Sanitation
+- Flight
+requires:
+- Banking
+- Astronomy
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/scientific-theory.png

@@ -1,0 +1,18 @@
+name: Plastics
+slug: plastics
+era: Atomic Era
+science_cost:
+  vanilla: 1410
+  gathering_storm: 1480
+eureka: Build an Oil Well
+infrastructure_units:
+- Offshore Oil Rig
+- Spec Ops
+other_unlocks: +1 Food on Fishing Boats
+leads_to:
+- Synthetic Materials
+requires:
+- Combustion
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/plastics.png

@@ -1,0 +1,20 @@
+name: Banking
+slug: banking
+era: Renaissance Era
+science_cost:
+  vanilla: 540
+  gathering_storm: 600
+eureka: Have the Guilds civic
+infrastructure_units:
+- Bank
+- Grand Bazaar
+- Great Zimbabwe
+other_unlocks: +2 Gold on Quarries (Vanilla and R&F)
+leads_to:
+- Scientific Theory
+requires:
+- Stirrups
+- Education
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/banking.png

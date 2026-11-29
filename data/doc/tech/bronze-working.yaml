@@ -1,0 +1,21 @@
+name: Bronze Working
+slug: bronze-working
+era: Ancient Era
+science_cost: 80
+eureka: Kill 3 Barbarians
+infrastructure_units:
+- Encampment
+- Barracks
+- Basilikoi Paides
+- Ikanda
+- Thành
+- Spearman
+- Hoplite
+other_unlocks: Reveals Iron and allows chopping Rainforest
+leads_to:
+- Iron Working
+requires:
+- Mining
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/bronze-working.png

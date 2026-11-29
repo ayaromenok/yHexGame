@@ -1,0 +1,19 @@
+name: Castles
+slug: castles
+era: Medieval Era
+science_cost: 390
+eureka: Have a government with 6 policy slots (Vanilla and R&F) Adopt a government
+  with 6 inherent policy slots (GS)
+infrastructure_units:
+- Medieval Walls
+- Alhambra
+- Courser
+- Black Army
+- Oromo Cavalry
+leads_to:
+- Siege Tactics
+requires:
+- Construction
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/castles.png

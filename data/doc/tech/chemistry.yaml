@@ -1,0 +1,21 @@
+name: Chemistry
+slug: chemistry
+era: Modern Era
+science_cost:
+  vanilla: 1250
+  gathering_storm: 1370
+eureka: Complete a Research Agreement R&F Have a level two Alliance.
+infrastructure_units:
+- Research Lab
+- Mountain Tunnel
+- AT Crew
+units_gathering_storm:
+- Mountain Tunnel
+leads_to:
+- Rocketry
+requires:
+- Sanitation
+- Replaceable Parts
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/chemistry.png

@@ -1,0 +1,20 @@
+name: Combustion
+slug: combustion
+era: Modern Era
+science_cost:
+  vanilla: 1250
+  gathering_storm: 1370
+eureka: Extract an Artifact Artifact
+infrastructure_units:
+- Golden Gate Bridge
+- Tank
+- Supply Convoy
+leads_to:
+- Combined Arms
+- Plastics
+requires:
+- Steel
+- Refining
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/combustion.png

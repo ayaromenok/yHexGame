@@ -1,0 +1,21 @@
+name: Construction
+slug: construction
+era: Classical Era
+science_cost: 200
+eureka: Build a Water Mill
+infrastructure_units:
+- Terracotta Army
+- Siege Tower
+- Toa
+- Lumber Mill
+units_gathering_storm:
+- Lumber Mill
+leads_to:
+- Castles
+- Military Engineering
+requires:
+- Masonry
+- Horseback Riding
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/construction.png

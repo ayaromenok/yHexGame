@@ -1,0 +1,21 @@
+name: Steam Power
+slug: steam-power
+era: Industrial Era
+science_cost:
+  vanilla: 970
+  gathering_storm: 1070
+eureka: Build 2 Shipyards
+infrastructure_units:
+- Railroad
+- Canal
+- Panama Canal
+- Ironclad
+other_unlocks: +2 Movement for embarked units
+leads_to:
+- Electricity
+- Radio
+requires:
+- Industrialization
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/steam-power.png

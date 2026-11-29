@@ -1,0 +1,19 @@
+name: Refining
+slug: refining
+era: Modern Era
+science_cost: 1250
+eureka: Build 1 Coal Power Plant
+infrastructure_units:
+- Oil Well
+- Battleship
+units_gathering_storm:
+- Oil Well
+- Battleship
+other_unlocks: Reveals Oil (GS)
+leads_to:
+- Combustion
+requires:
+- Rifling
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/refining.png

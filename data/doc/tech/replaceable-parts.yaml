@@ -1,0 +1,20 @@
+name: Replaceable Parts
+slug: replaceable-parts
+era: Modern Era
+science_cost:
+  vanilla: 1140
+  gathering_storm: 1250
+eureka: Own 3 Line Infantries
+infrastructure_units:
+- Food Market
+- Infantry
+- Digger
+other_unlocks: +1 Food on Farms for each adjacent farm +1 Production on Pastures
+leads_to:
+- Advanced Ballistics
+- Chemistry
+requires:
+- Economics
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/replaceable-parts.png

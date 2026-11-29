@@ -1,0 +1,16 @@
+name: Astronomy
+slug: astronomy
+era: Renaissance Era
+science_cost:
+  vanilla: 660
+  gathering_storm: 730
+eureka: Build a University next to a Mountain
+infrastructure_units:
+- Potala Palace
+leads_to:
+- Scientific Theory
+requires:
+- Education
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/astronomy.png

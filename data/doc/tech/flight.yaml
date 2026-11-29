@@ -1,0 +1,23 @@
+name: Flight
+slug: flight
+era: Modern Era
+science_cost:
+  vanilla: 1140
+  gathering_storm: 1250
+eureka: Build an Industrial era or later wonder
+infrastructure_units:
+- Airstrip
+- Aerodrome
+- Hangar
+- Biplane
+- Observation Balloon
+other_unlocks: Bonus Tourism to all improvements that provide Culture, and also to
+  Colossal Heads, Kampung, Kurgan and Rock-Hewn Church
+leads_to:
+- Radio
+requires:
+- Industrialization
+- Scientific Theory
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/flight.png

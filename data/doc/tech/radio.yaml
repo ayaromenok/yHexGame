@@ -1,0 +1,22 @@
+name: Radio
+slug: radio
+era: Modern Era
+science_cost:
+  vanilla: 1250
+  gathering_storm: 1370
+eureka: Build a National Park
+infrastructure_units:
+- Seaside Resort
+- Broadcast Center
+- Film Studio
+other_unlocks: Reveals Aluminum
+leads_to:
+- Computers
+- Advanced Flight
+- Rocketry
+requires:
+- Steam Power
+- Flight
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/radio.png

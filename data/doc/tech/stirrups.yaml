@@ -1,0 +1,20 @@
+name: Stirrups
+slug: stirrups
+era: Medieval Era
+science_cost: 390
+eureka: Have the Feudalism civic
+infrastructure_units:
+- Knight
+- Mamluk
+- Keshig
+- Mandekalu Cavalry
+other_unlocks: +1 Food on Pastures
+leads_to:
+- Banking
+- Gunpowder
+requires:
+- Horseback Riding
+- Apprenticeship
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/stirrups.png

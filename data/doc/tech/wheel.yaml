@@ -1,0 +1,16 @@
+name: Wheel
+slug: wheel
+era: Ancient Era
+science_cost: 80
+eureka: Mine a resource
+infrastructure_units:
+- Water Mill
+- Heavy Chariot
+- Maryannu Chariot Archer
+leads_to:
+- Engineering
+requires:
+- Mining
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/wheel.png

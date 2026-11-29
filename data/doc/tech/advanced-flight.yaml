@@ -1,0 +1,19 @@
+name: Advanced Flight
+slug: advanced-flight
+era: Atomic Era
+science_cost:
+  vanilla: 1410
+  gathering_storm: 1480
+eureka: Build 3 (GS 2) Biplanes
+infrastructure_units:
+- Airport
+- Fighter
+- Bomber
+- P-51 Mustang
+leads_to:
+- Satellites
+requires:
+- Radio
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/advanced-flight.png

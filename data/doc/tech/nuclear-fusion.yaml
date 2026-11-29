@@ -1,0 +1,12 @@
+name: Nuclear Fusion
+slug: nuclear-fusion
+era: Information Era
+science_cost: 2155
+eureka: Boost through Great Scientist or Spy
+other_unlocks: Launch Mars Reactor (Vanilla and R&F) Operation Ivy Build Thermonuclear
+  Device
+requires:
+- Lasers
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/nuclear-fusion.png

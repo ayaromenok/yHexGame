@@ -1,0 +1,23 @@
+name: Steel
+slug: steel
+era: Modern Era
+science_cost:
+  vanilla: 1140
+  gathering_storm: 1250
+eureka: Build a Coal Mine and an Ironclad
+infrastructure_units:
+- Eiffel Tower
+- Oil Well
+- Battleship
+- Artillery
+other_unlocks: +1 Production on Lumber Mill Unlocks Urban Defenses Reveals Oil (Vanilla
+  and R&F)
+leads_to:
+- Advanced Ballistics
+- Combustion
+- Combined Arms
+requires:
+- Rifling
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/steel.png

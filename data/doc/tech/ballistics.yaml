@@ -1,0 +1,18 @@
+name: Ballistics
+slug: ballistics
+era: Industrial Era
+science_cost:
+  vanilla: 845
+  gathering_storm: 930
+eureka: Have 2 Forts in your territory
+infrastructure_units:
+- Field Cannon
+- Cuirassier
+- Rough Rider
+leads_to:
+- Rifling
+requires:
+- Metal Casting
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/ballistics.png

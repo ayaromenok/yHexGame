@@ -1,0 +1,20 @@
+name: Rocketry
+slug: rocketry
+era: Atomic Era
+science_cost:
+  vanilla: 1410
+  gathering_storm: 1480
+eureka: Boost through Great Scientist or Spy
+infrastructure_units:
+- Missile Silo
+- Spaceport
+other_unlocks: Launch Earth Satellite +1 Production on Quarries
+leads_to:
+- Satellites
+- Guidance Systems
+requires:
+- Radio
+- Chemistry
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/rocketry.png

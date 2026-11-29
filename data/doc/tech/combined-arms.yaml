@@ -1,0 +1,19 @@
+name: Combined Arms
+slug: combined-arms
+era: Atomic Era
+science_cost:
+  vanilla: 1410
+  gathering_storm: 1480
+eureka: Build an Airstrip (Vanilla and R&F) Have 3 Armies or Armadas (GS)
+infrastructure_units:
+- Destroyer
+- Aircraft Carrier
+other_unlocks: Reveals Uranium
+leads_to:
+- Nuclear Fission
+requires:
+- Steel
+- Combustion
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/combined-arms.png

@@ -1,0 +1,21 @@
+name: Horseback Riding
+slug: horseback-riding
+era: Classical Era
+science_cost: 120
+eureka: Build a Pasture
+infrastructure_units:
+- Stable
+- Ordu
+- Horseman
+- Saka Horse Archer
+- Varu
+- Hetairoi
+leads_to:
+- Construction
+- Apprenticeship
+- Stirrups
+requires:
+- Archery
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/horseback-riding.png

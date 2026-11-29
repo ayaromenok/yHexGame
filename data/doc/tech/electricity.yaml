@@ -1,0 +1,25 @@
+name: Electricity
+slug: electricity
+era: Modern Era
+science_cost:
+  vanilla: 1250
+  gathering_storm: 1370
+eureka: Own 3 (GS 2) Privateers
+infrastructure_units:
+- Seaport
+- Power Plant
+- Oil Power Plant
+- Hydroelectric Dam
+- Submarine
+- U-Boat
+units_gathering_storm:
+- Oil Power Plant
+- Hydroelectric Dam
+other_unlocks: Convert to Oil Power GS
+leads_to:
+- Computers
+requires:
+- Steam Power
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/electricity.png

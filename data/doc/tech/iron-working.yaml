@@ -1,0 +1,20 @@
+name: Iron Working
+slug: iron-working
+era: Classical Era
+science_cost: 120
+eureka: Build an Iron Mine
+infrastructure_units:
+- Jebel Barkal
+- Oppidum
+- Swordsman
+- Ngao Mbeba
+- Legion
+- Immortal
+- Hypaspist
+leads_to:
+- Machinery
+requires:
+- Bronze Working
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/iron-working.png

@@ -1,0 +1,17 @@
+name: Robotics
+slug: robotics
+era: Information Era
+science_cost: 2155
+eureka: Have the Globalization civic
+infrastructure_units:
+- Giant Death Robot
+other_unlocks: +1 Production (GS +1 Food) on Pastures Launch Mars Habitation (Vanilla
+  and R&F)
+requires:
+- Computers
+- Satellites
+- Guidance Systems
+- Lasers
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/robotics.png

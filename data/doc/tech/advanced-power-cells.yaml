@@ -1,0 +1,11 @@
+name: Advanced Power Cells
+slug: advanced-power-cells
+era: Future Era
+science_cost: 2200 or 2300
+eureka: Boost through Spy
+other_effects: Carbon emission from units is reduced by 50%.
+giant_death_robot_upgrades: 'Particle Beam Siege Cannon: Ranged attacks against cities
+  and Encampments are 100% effective and gain +30 Ranged Strength'
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/advanced-power-cells.png

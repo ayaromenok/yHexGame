@@ -1,0 +1,15 @@
+name: Astrology
+slug: astrology
+era: Ancient Era
+science_cost: 50
+eureka: Find a Natural Wonder
+infrastructure_units:
+- Holy Site
+- Lavra
+- Shrine
+- Stonehenge
+leads_to:
+- Celestial Navigation
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/astrology.png

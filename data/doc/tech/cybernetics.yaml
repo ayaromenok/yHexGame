@@ -1,0 +1,11 @@
+name: Cybernetics
+slug: cybernetics
+era: Future Era
+science_cost: 2200 or 2300
+eureka: Boost through Spy
+other_effects: +1 Production to Lumber Mills.
+giant_death_robot_upgrades: 'Enhanced Mobility: +3 Movement, can perform a Jump action
+  to cross over Mountains terrain'
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/cybernetics.png

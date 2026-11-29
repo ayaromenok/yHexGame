@@ -1,0 +1,20 @@
+name: Education
+slug: education
+era: Medieval Era
+science_cost: 390
+eureka: Earn a Great Scientist.
+infrastructure_units:
+- University
+- Hagia Sophia
+- University of Sankore
+- Mission
+leads_to:
+- Mass Production
+- Banking
+- Astronomy
+requires:
+- Mathematics
+- Apprenticeship
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/education.png

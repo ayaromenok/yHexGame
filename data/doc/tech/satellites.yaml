@@ -1,0 +1,17 @@
+name: Satellites
+slug: satellites
+era: Information Era
+science_cost: 1850
+eureka: Boost through Great Scientist or Spy Build 2 Broadcast Centers (GS)
+infrastructure_units:
+- Solar Farm
+- Mechanized Infantry
+other_unlocks: Launch Moon Landing
+leads_to:
+- Robotics
+requires:
+- Advanced Flight
+- Rocketry
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/satellites.png

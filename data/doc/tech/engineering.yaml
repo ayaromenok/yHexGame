@@ -1,0 +1,17 @@
+name: Engineering
+slug: engineering
+era: Classical Era
+science_cost: 200
+eureka: Build Ancient Walls
+infrastructure_units:
+- Aqueduct
+- Bath
+- Machu Picchu
+- Catapult
+leads_to:
+- Machinery
+requires:
+- Wheel
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/engineering.png

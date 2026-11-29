@@ -1,0 +1,9 @@
+name: Seasteads
+slug: seasteads
+era: Future Era
+science_cost: 2200 or 2300
+eureka: Boost through Spy
+other_effects: Seastead +1 Diplomatic Victory point
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/seasteads.png

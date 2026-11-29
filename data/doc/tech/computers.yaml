@@ -1,0 +1,21 @@
+name: Computers
+slug: computers
+era: Atomic Era
+science_cost:
+  vanilla: 1580
+  gathering_storm: 1660
+eureka: Have a government with 8 policy slots (Vanilla and R&F) Adopt a government
+  with 8 inherent policy slots (GS)
+infrastructure_units:
+- Flood Barrier
+- Drone
+other_unlocks: +1 Spy capacity +100% (GS +25%) Tourism
+leads_to:
+- Telecommunications
+- Robotics
+requires:
+- Electricity
+- Radio
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/computers.png

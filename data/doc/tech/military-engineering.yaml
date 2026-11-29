@@ -1,0 +1,18 @@
+name: Military Engineering
+slug: military-engineering
+era: Medieval Era
+science_cost: 390
+eureka: Build an Aqueduct.
+infrastructure_units:
+- Armory
+- Military Engineer
+- Trebuchet
+- Domrey
+other_unlocks: Reveals Niter
+leads_to:
+- Gunpowder
+requires:
+- Construction
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/military-engineering.png

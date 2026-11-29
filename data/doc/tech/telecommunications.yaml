@@ -1,0 +1,12 @@
+name: Telecommunications
+slug: telecommunications
+era: Information Era
+science_cost: 1850
+eureka: Build 2 Broadcast Centers Boost through Great Scientist or Spy (GS)
+infrastructure_units:
+- Nuclear Submarine
+requires:
+- Computers
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/telecommunications.png

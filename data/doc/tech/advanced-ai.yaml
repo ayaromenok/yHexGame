@@ -1,0 +1,10 @@
+name: Advanced AI
+slug: advanced-ai
+era: Future Era
+science_cost: 2200 or 2300
+eureka: Boost through Spy
+giant_death_robot_upgrades: 'Drone Air Defense: Anti-Air Defense Strength increased
+  to 130.'
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/advanced-ai.png

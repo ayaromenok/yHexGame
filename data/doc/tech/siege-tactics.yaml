@@ -1,0 +1,18 @@
+name: Siege Tactics
+slug: siege-tactics
+era: Renaissance Era
+science_cost:
+  vanilla: 660
+  gathering_storm: 730
+eureka: Own 2 Trebuchets
+infrastructure_units:
+- Renaissance Walls
+- Tsikhe
+- Fort
+leads_to:
+- Military Science
+requires:
+- Castles
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/siege-tactics.png

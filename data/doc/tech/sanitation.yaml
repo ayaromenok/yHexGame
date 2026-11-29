@@ -1,0 +1,18 @@
+name: Sanitation
+slug: sanitation
+era: Industrial Era
+science_cost:
+  vanilla: 970
+  gathering_storm: 1070
+eureka: Build 2 Neighborhoods
+infrastructure_units:
+- Sewer
+- Országház
+- Medic
+leads_to:
+- Chemistry
+requires:
+- Scientific Theory
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/sanitation.png

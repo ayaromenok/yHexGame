@@ -1,0 +1,19 @@
+name: Mathematics
+slug: mathematics
+era: Classical Era
+science_cost: 200
+eureka: Build 3 Different Specialty Districts
+infrastructure_units:
+- Petra
+- Diplomatic Quarter
+- Consulate
+other_unlocks: +1 Movement for all naval units
+leads_to:
+- Military Tactics
+- Education
+- Buttress
+requires:
+- Currency
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/mathematics.png

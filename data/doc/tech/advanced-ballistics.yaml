@@ -1,0 +1,19 @@
+name: Advanced Ballistics
+slug: advanced-ballistics
+era: Atomic Era
+science_cost:
+  vanilla: 1410
+  gathering_storm: 1480
+eureka: Build 2 Power Plants Build 1 Oil Power Plant (GS)
+infrastructure_units:
+- Machine Gun
+- Anti-Air Gun
+leads_to:
+- Nuclear Fission
+- Guidance Systems
+requires:
+- Replaceable Parts
+- Steel
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/advanced-ballistics.png

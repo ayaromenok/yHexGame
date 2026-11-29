@@ -1,0 +1,19 @@
+name: Rifling
+slug: rifling
+era: Industrial Era
+science_cost:
+  vanilla: 970
+  gathering_storm: 1070
+eureka: Build a Niter Mine
+infrastructure_units:
+- Ranger
+- Highlander
+leads_to:
+- Steel
+- Refining
+requires:
+- Ballistics
+- Military Science
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/rifling.png

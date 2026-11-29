@@ -1,0 +1,19 @@
+name: Buttress
+slug: buttress
+era: Medieval Era
+science_cost: 300
+eureka: Build a Classical Era or later Wonder
+infrastructure_units:
+- Dam
+- Hagia Sophia
+units_gathering_storm:
+- Hagia Sophia
+leads_to:
+- Cartography
+- Mass Production
+requires:
+- Shipbuilding
+- Mathematics
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/buttress.png

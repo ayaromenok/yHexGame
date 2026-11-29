@@ -1,0 +1,17 @@
+name: Archery
+slug: archery
+era: Ancient Era
+science_cost: 50
+eureka: Kill a unit with a Slinger
+infrastructure_units:
+- Temple of Artemis
+- Archer
+- Pítati Archer
+- Hul'che
+leads_to:
+- Horseback Riding
+requires:
+- Animal Husbandry
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/archery.png

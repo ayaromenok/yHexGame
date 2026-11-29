@@ -1,0 +1,19 @@
+name: Nuclear Fission
+slug: nuclear-fission
+era: Atomic Era
+science_cost:
+  vanilla: 1580
+  gathering_storm: 1660
+eureka: Boost through Great Scientist or Spy
+infrastructure_units:
+- Nuclear Power Plant
+other_unlocks: Manhattan Project Build Nuclear Device Convert to Nuclear Power GS
+  Recommission Nuclear Reactor GS
+leads_to:
+- Lasers
+requires:
+- Advanced Ballistics
+- Combined Arms
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/nuclear-fission.png

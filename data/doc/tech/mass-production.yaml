@@ -1,0 +1,19 @@
+name: Mass Production
+slug: mass-production
+era: Renaissance Era
+science_cost:
+  vanilla: 540
+  gathering_storm: 600
+eureka: Build a Lumber Mill
+infrastructure_units:
+- Shipyard
+- Venetian Arsenal
+leads_to:
+- Industrialization
+requires:
+- Military Tactics
+- Buttress
+- Education
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/mass-production.png

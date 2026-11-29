@@ -1,0 +1,19 @@
+name: Masonry
+slug: masonry
+era: Ancient Era
+science_cost: 80
+eureka: Build a Quarry
+infrastructure_units:
+- Ancient Walls
+- Pyramids
+- Great Wall
+- Nubian Pyramid
+- Battering Ram
+other_unlocks: Allows harvesting Stone
+leads_to:
+- Construction
+requires:
+- Mining
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/masonry.png

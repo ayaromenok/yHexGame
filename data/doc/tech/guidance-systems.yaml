@@ -1,0 +1,16 @@
+name: Guidance Systems
+slug: guidance-systems
+era: Information Era
+science_cost: 1850
+eureka: Kill a Fighter
+infrastructure_units:
+- Rocket Artillery
+- Mobile SAM
+leads_to:
+- Robotics
+requires:
+- Rocketry
+- Advanced Ballistics
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/guidance-systems.png

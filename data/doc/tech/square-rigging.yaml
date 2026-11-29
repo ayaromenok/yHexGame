@@ -1,0 +1,18 @@
+name: Square Rigging
+slug: square-rigging
+era: Renaissance Era
+science_cost:
+  vanilla: 660
+  gathering_storm: 730
+eureka: Kill a unit with a Musketman
+infrastructure_units:
+- Frigate
+- De Zeven Provinciën
+other_unlocks: +1 Movement for Embarked units
+leads_to:
+- Industrialization
+requires:
+- Cartography
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/square-rigging.png

@@ -1,0 +1,24 @@
+name: Machinery
+slug: machinery
+era: Medieval Era
+science_cost: 300
+eureka: Own 3 Archers
+infrastructure_units:
+- Lumber Mill
+- Kilwa Kisiwani
+- Crossbowman
+- Voi Chiến
+- Crouching Tiger
+- Skirmisher
+- Warak'aq
+- Siege Tower
+units_gathering_storm:
+- Siege Tower
+leads_to:
+- Printing
+requires:
+- Iron Working
+- Engineering
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/machinery.png

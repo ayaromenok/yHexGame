@@ -1,0 +1,19 @@
+name: Cartography
+slug: cartography
+era: Renaissance Era
+science_cost:
+  vanilla: 540
+  gathering_storm: 600
+eureka: Build 2 Harbors
+infrastructure_units:
+- Casa de Contratación
+- Caravel
+- Nau
+other_unlocks: +1 (R&F +2) Gold on Fishing Boats. Allows Ocean movement.
+leads_to:
+- Square Rigging
+requires:
+- Buttress
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/cartography.png

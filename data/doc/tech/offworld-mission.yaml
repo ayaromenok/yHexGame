@@ -1,0 +1,11 @@
+name: Offworld Mission
+slug: offworld-mission
+era: Future Era
+science_cost: 2500
+eureka: Boost through Spy
+other_effects: Lagrange Laser Station Terrestrial Laser Station
+leads_to:
+- Future Tech
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/offworld-mission.png

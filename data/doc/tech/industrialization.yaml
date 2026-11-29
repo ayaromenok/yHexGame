@@ -1,0 +1,24 @@
+name: Industrialization
+slug: industrialization
+era: Industrial Era
+science_cost:
+  vanilla: 845
+  gathering_storm: 930
+eureka: Build 3 (GS 2) Workshops
+infrastructure_units:
+- Factory
+- Electronics Factory
+- Ruhr Valley
+- Coal Power Plant
+units_gathering_storm:
+- Coal Power Plant
+other_unlocks: Reveals Coal +1 Production on Mines Convert to Coal Power GS
+leads_to:
+- Steam Power
+- Flight
+requires:
+- Mass Production
+- Square Rigging
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/industrialization.png

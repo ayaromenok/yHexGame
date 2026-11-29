@@ -1,0 +1,18 @@
+name: Celestial Navigation
+slug: celestial-navigation
+era: Classical Era
+science_cost: 120
+eureka: Improve 2 Sea Resources
+infrastructure_units:
+- Harbor
+- Royal Navy Dockyard
+- Cothon
+- Lighthouse
+- Great Lighthouse
+other_unlocks: Allows embarking Traders and harvesting Fish, Crabs
+requires:
+- Sailing
+- Astrology
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/celestial-navigation.png
