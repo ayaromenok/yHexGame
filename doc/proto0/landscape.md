@@ -1,24 +1,33 @@
-## version 20261129
+## version 202611300121
 
 ## Main landscape type
 
 ### Passable
 
-    - flat
-    - hill
+    - FLAT
+    - HILL
 
 ### Not passable
 
-    - rock
-    - lake
-    - sea
-    - swamp
+    - MOUNTAIN
+    - LAKE
+    - SEA
+    - SWAMP
+    - RIVER
 
-## Additional landscape type
+## Additional landscape modifier (should be displayed on top of main landscape type)
 
-    - River goin only on the edge of passable hex types..
-    - Ford make a passage over river
-    - Bridge make a passage over river
-    - Tunner make a passage over rock
-    - Mountain pass make passage over rock
-    - swamp path make passage over swamp
+    - FORD make a passage over RIVER
+    - BRIDGE make a passage over RIVER
+    - TUNNEL make a passage over MOUNTAIN
+    - TUNNEL make a passage under RIVER
+    - MOUNTAIN PASS make passage over MOUNTAIN
+    - SWAMP PASS make passage over SWAMP
+
+## River
+
+    - RIVER exist only on the edge of hex tiles (except LAKE or SEA)
+    - RIVER can start on from the MOUNTAIN, HILL or SWAMP tile
+    - RIVER can finish in LAKE, SEA or another RIVER
+    - RIVER should be displayed with double width line with blue color
+    - RIVER crossable only via FORD, BRIDGE or TUNNEL
