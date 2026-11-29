@@ -1,0 +1,13 @@
+name: Païtiti
+slug: paititi
+effects:
+- +2 Culture and +3 Gold to adjacent tiles. Cities that own tiles of Païtiti gain
+  a +4 Gold bonus on international trade routes.
+size: 3 tiles (triangle)
+passable: false
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Maya & Gran Colombia Pack
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/paititi.png

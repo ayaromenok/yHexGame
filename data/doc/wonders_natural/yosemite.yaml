@@ -1,0 +1,14 @@
+name: Yosemite
+slug: yosemite
+effects:
+- +1 Gold, +1 Science to adjacent tiles
+- GS +1 Gold, +1 Food, +1 Science to adjacent tiles
+notes:
+- Not considered a Mountain in-game. Found standing alone.
+size: 2 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/yosemite.png

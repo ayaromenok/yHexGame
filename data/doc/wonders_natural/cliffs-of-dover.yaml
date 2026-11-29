@@ -1,0 +1,15 @@
+name: Cliffs of Dover
+slug: cliffs-of-dover
+effects:
+- +3 Gold, +3 Culture, and +2 Food on wonder tiles.
+- GS +4 Appeal to adjacent tiles (instead of the usual +2)
+notes:
+- Only found on coastal Grassland and Plains Hills tiles, sometimes next to normal
+  Cliffs.
+size: 2 tiles
+passable: true
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/cliffs-of-dover.png

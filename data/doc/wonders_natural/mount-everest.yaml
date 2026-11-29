@@ -1,0 +1,15 @@
+name: Mount Everest
+slug: mount-everest
+effects:
+- +1 Faith to adjacent tiles.
+- Religious units are given a permanent bonus when they move adjacent to Mount Everest
+  for the first time - this bonus lets them move on hills more quickly.
+notes:
+- Acts as a Mountain. Found in mountain ranges.
+size: 3 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/mount-everest.png

@@ -1,0 +1,16 @@
+name: Matterhorn
+slug: matterhorn
+effects:
+- +1 Culture to adjacent tiles.
+- Land units are given a permanent bonus when they move adjacent to Matterhorn wonder
+  for the first time - this bonus lets them move more quickly on Hill tiles, and grants
+  +3 Strength Combat Strength when fighting in hills.
+notes:
+- Acts as a Mountain.
+size: 1 tile
+passable: false
+gathering_storm: false
+rise_and_fall: true
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/matterhorn.png

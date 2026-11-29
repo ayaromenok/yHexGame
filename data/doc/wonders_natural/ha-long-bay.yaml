@@ -1,0 +1,15 @@
+name: Hạ Long Bay
+slug: ha-long-bay
+effects:
+- +3 Food, +1 Production, and +1 Culture on wonder tiles.
+- +15 Strength Combat Strength when defending on wonder tiles.
+notes:
+- Appears on Coast tiles.
+size: 2 tiles
+passable: true
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Khmer and Indonesia Civilization & Scenario Pack
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/ha-long-bay.png

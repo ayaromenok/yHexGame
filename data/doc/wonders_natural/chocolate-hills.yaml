@@ -1,0 +1,11 @@
+name: Chocolate Hills
+slug: chocolate-hills
+effects:
+- +1 Food, +2 Production and +1 Science on wonder tiles.
+size: 4 tiles
+passable: true
+gathering_storm: true
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/chocolate-hills.png

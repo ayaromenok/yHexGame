@@ -1,0 +1,15 @@
+name: Pamukkale
+slug: pamukkale
+effects:
+- +1 Amenity. Provides an additional Amenity if adjacent to an Entertainment Complex.
+- Major adjacency bonus to Theater Square, Campus and Commercial Hub districts. Standard
+  adjacency bonus to the Holy Site district.
+notes:
+- Provides fresh water.
+size: 2 tiles
+passable: false
+gathering_storm: true
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/pamukkale.png

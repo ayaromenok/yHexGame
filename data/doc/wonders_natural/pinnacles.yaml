@@ -1,0 +1,14 @@
+name: Pinnacles
+slug: pinnacles
+scenario: Outback Tycoon
+effects:
+- +1 Culture, +1 Science to adjacent tiles
+notes:
+- Found standing alone.
+size: 1 tile
+passable: false
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/pinnacles.png

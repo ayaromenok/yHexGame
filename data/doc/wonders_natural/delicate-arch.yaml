@@ -1,0 +1,13 @@
+name: Delicate Arch
+slug: delicate-arch
+effects:
+- +2 Faith and +1 Gold to adjacent tiles.
+notes:
+- Appears in Desert regions.
+size: 1 tile
+passable: false
+gathering_storm: false
+rise_and_fall: true
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/delicate-arch.png

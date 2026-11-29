@@ -1,0 +1,14 @@
+name: Pantanal
+slug: pantanal
+effects:
+- +2 Food, +2 Culture on wonder tiles.
+notes:
+- Acts as a Marsh.
+- Does not actually count as a Marsh in-game.
+size: 4 tiles
+passable: true
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/pantanal.png

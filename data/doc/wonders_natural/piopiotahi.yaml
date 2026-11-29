@@ -1,0 +1,13 @@
+name: Piopiotahi
+slug: piopiotahi
+effects:
+- +1 Gold and +1 Culture to adjacent tiles.
+notes:
+- Appears on land tiles by the Coast.
+size: 3 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/piopiotahi.png

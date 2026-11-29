@@ -1,0 +1,13 @@
+name: Ik-Kil
+slug: ik-kil
+effects:
+- +50% Production when producing wonders and districts in the adjacent tiles.
+notes:
+- Provides fresh water.
+size: 1 tile
+passable: false
+gathering_storm: true
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/ik-kil.png

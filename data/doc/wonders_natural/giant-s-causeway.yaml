@@ -1,0 +1,16 @@
+name: Giant's Causeway
+slug: giant-s-causeway
+effects:
+- +1 Culture to adjacent tiles.
+- Grants a permanent +5 Strength Combat Strength bonus to land units when they move
+  adjacent to the wonder for the first time.
+notes:
+- Appears on Coasts, with one land and one water tile.
+size: 2 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Vikings Scenario Pack
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/giant-s-causeway.png

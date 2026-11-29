@@ -1,0 +1,16 @@
+name: Lysefjord
+slug: lysefjord
+effects:
+- +1 Production to adjacent tiles.
+- Naval units are granted a free Promotion when they move adjacent to the wonder for
+  the first time.
+notes:
+- Appears on land tiles by the Coast.
+size: 3 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Vikings Scenario Pack
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/lysefjord.png

@@ -1,0 +1,15 @@
+name: Dead Sea
+slug: dead-sea
+effects:
+- +2 Faith and +2 Culture on wonder tiles.
+- Units healing on adjacent tiles are healed completely.
+notes:
+- Acts as a Lake, providing adjacent tiles with fresh water.
+- GS Doesn't provide fresh water. Acts as Coast.
+size: 2 tiles
+passable: true
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/dead-sea.png

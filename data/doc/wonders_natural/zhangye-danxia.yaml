@@ -1,0 +1,13 @@
+name: Zhangye Danxia
+slug: zhangye-danxia
+effects:
+- +2 General and +2 Merchant points if you own at least one of the tiles.
+notes:
+- Acts as a Mountain. Found in mountain ranges.
+size: 3 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: true
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/zhangye-danxia.png

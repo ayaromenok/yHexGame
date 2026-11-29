@@ -1,0 +1,11 @@
+name: Gobustan
+slug: gobustan
+effects:
+- +3 Culture and +1 Production on wonder tiles
+size: 3 tiles
+passable: true
+gathering_storm: true
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/gobustan.png

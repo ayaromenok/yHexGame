@@ -1,0 +1,17 @@
+name: Eyjafjallajökull
+slug: eyjafjallajokull
+effects:
+- +1 Culture and +2 Food to adjacent tiles. (GS +1 Culture and +1 Food to adjacent
+  tiles.)
+notes:
+- Not considered a Mountain in-game. Found standing alone.
+- GS Is considered a Volcano. On eruption grants medium yields and is most likely
+  to damage buildings and districts. Infrequently erupts, but is always active.
+size: 2 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Vikings Scenario Pack
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/eyjafjallajokull.png

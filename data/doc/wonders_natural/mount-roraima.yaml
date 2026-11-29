@@ -1,0 +1,13 @@
+name: Mount Roraima
+slug: mount-roraima
+effects:
+- +1 Faith and +1 Science to adjacent tiles.
+notes:
+- Acts as a Mountain. Found standing alone.
+size: 4 tile
+passable: false
+gathering_storm: false
+rise_and_fall: true
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/mount-roraima.png

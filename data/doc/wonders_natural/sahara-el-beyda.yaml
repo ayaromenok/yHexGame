@@ -1,0 +1,13 @@
+name: Sahara el Beyda
+slug: sahara-el-beyda
+effects:
+- +1 Science, +1 Culture and +4 Gold on wonder tiles.
+notes:
+- Appears in the Desert regions.
+size: 4 tiles
+passable: true
+gathering_storm: true
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/sahara-el-beyda.png

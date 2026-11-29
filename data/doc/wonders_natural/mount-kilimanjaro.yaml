@@ -1,0 +1,15 @@
+name: Mount Kilimanjaro
+slug: mount-kilimanjaro
+effects:
+- +2 Food to adjacent tiles.
+notes:
+- Acts as a Mountain. Found standing alone.
+- GS Is considered a Volcano. On eruption it gives low yields and is most likely to
+  damage improvements and buildings. Infrequently erupts, but is always active.
+size: 1 tile
+passable: false
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/mount-kilimanjaro.png

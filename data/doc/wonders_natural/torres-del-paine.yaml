@@ -1,0 +1,14 @@
+name: Torres del Paine
+slug: torres-del-paine
+effects:
+- Doubles the base terrain yields of all adjacent tiles. Tile feature bonuses (such
+  as Forest, Rainforest, and Marsh yields) are not modified.
+notes:
+- Not considered a Mountain in-game. Found standing alone.
+size: 2 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/torres-del-paine.png

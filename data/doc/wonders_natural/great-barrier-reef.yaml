@@ -1,0 +1,14 @@
+name: Great Barrier Reef
+slug: great-barrier-reef
+effects:
+- +3 Food and +2 Science on wonder tiles.
+- Major adjacency bonus to Campus district.
+notes:
+- Appears on Coast tiles.
+size: 2 tiles
+passable: true
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/great-barrier-reef.png

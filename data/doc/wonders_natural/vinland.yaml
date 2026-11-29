@@ -1,0 +1,15 @@
+name: Vinland
+slug: vinland
+scenario: Vikings, Traders, and Raiders!
+effects:
+- +1 Culture, +1 Gold to adjacent tiles. Provides VP points for activating Great Admirals
+  adjacent to the wonder.
+notes:
+- Found in the middle of the ocean on the western edge of the map.
+size: 3 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/vinland.png

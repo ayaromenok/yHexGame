@@ -1,0 +1,16 @@
+name: Eye of the Sahara
+slug: eye-of-the-sahara
+effects:
+- +1 Production on wonder tiles. Additional +1 Production and +3 Science on wonder
+  tiles after the game reaches the Atomic Era.
+- GS +2 Production and +1 Science on wonder tiles. Additional +1 Production and +3
+  Science on wonder tiles after the game reaches the Atomic Era.
+notes:
+- Appears in Desert regions.
+size: 3 tiles
+passable: true
+gathering_storm: false
+rise_and_fall: true
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/eye-of-the-sahara.png

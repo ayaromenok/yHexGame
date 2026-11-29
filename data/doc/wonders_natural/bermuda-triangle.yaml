@@ -1,0 +1,16 @@
+name: Bermuda Triangle
+slug: bermuda-triangle
+effects:
+- +5 Science to adjacent tiles.
+- Naval units entering it gain the "Mysterious Currents" ability, granting +1 Movement,
+  and are immediately teleported to an Ocean tile on the opposite side of the world.
+notes:
+- Only found on Ocean tiles.
+size: 3 tiles (triangle)
+passable: true
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Maya & Gran Colombia Pack
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/bermuda-triangle.png

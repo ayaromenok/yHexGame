@@ -1,0 +1,13 @@
+name: Galápagos Islands
+slug: galapagos-islands
+effects:
+- +2 Science to adjacent tiles.
+notes:
+- Appears on Coast tiles.
+size: 2 tiles
+passable: false
+gathering_storm: false
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/galapagos-islands.png

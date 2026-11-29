@@ -1,0 +1,13 @@
+name: Ubsunur Hollow
+slug: ubsunur-hollow
+effects:
+- +2 Faith, +1 Food and +1 Production on wonder tiles.
+notes:
+- Acts as a Marsh.
+size: 4 tiles
+passable: true
+gathering_storm: false
+rise_and_fall: true
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/ubsunur-hollow.png

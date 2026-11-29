@@ -1,0 +1,14 @@
+name: Mount Vesuvius
+slug: mount-vesuvius
+effects:
+- +1 Production to adjacent tiles
+notes:
+- Acts as a Volcano. On eruption it gives high yields to adjacent tiles, but large
+  Citizen Population loss. Always active.
+size: 1 tile
+passable: false
+gathering_storm: true
+rise_and_fall: false
+mentioned_in_eureka_tech:
+- Astrology
+icon: ./icons/mount-vesuvius.png
