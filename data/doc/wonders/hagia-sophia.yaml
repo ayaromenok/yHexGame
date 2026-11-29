@@ -1,0 +1,27 @@
+name: Hagia Sophia
+slug: hagia-sophia
+era: Medieval Era
+production_cost: 710
+requires:
+- name: Education
+  kind: tech
+  era: Medieval Era
+  science_cost: 390
+  in_tech_tree: true
+requires_gathering_storm:
+- name: Buttress
+  kind: tech
+  era: Medieval Era
+  science_cost: 300
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Buttress
+- Education
+effects:
+- +4 Faith
+- Missionaries and Apostles can spread religion 1 extra time.
+placement: Must be built on flat land adjacent to a Holy Site district, and player
+  must have founded a religion.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/hagia-sophia.png

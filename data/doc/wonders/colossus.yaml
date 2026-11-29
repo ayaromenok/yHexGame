@@ -1,0 +1,22 @@
+name: Colossus
+slug: colossus
+era: Classical Era
+production_cost: 400
+requires:
+- name: Shipbuilding
+  kind: tech
+  era: Classical Era
+  science_cost: 200
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Shipbuilding
+effects:
+- +3 Gold
+- +1 Admiral point per turn
+- +1 Trade Route capacity
+- Grants a Trader unit.
+placement: Must be built on Coast and adjacent to land and a Harbor district. Cannot
+  be built on a Lake.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/colossus.png

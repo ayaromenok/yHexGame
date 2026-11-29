@@ -1,0 +1,23 @@
+name: University of Sankore
+slug: university-of-sankore
+era: Medieval Era
+production_cost: 710
+requires:
+- name: Education
+  kind: tech
+  era: Medieval Era
+  science_cost: 390
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Education
+effects:
+- +3 Science
+- +1 Faith
+- +2 Scientist points per turn
+- +2 Science for every Trade Route to this city
+- Domestic Trade Routes grant an additional +1 Faith to this city.
+- Other Civilizations' Trade Routes to this city grant them +1 Science and +1 Gold.
+placement: Must be built on a Desert or Desert Hill adjacent to a Campus with a University.
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/university-of-sankore.png

@@ -1,0 +1,19 @@
+name: Estádio do Maracanã
+slug: estadio-do-maracana
+era: Atomic Era
+production_cost: 1740
+requires:
+- name: Professional Sports
+  kind: civic
+  era: Atomic Era
+  culture_cost: 2185
+listed_as_units_governments_by:
+- Professional Sports
+effects:
+- +6 Culture in each city of your civilization
+- +2 Amenities in each city of your civilization
+placement: Must be built on flat land adjacent to an Entertainment Complex with a
+  Stadium.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/estadio-do-maracana.png

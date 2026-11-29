@@ -1,0 +1,18 @@
+name: Petra
+slug: petra
+era: Classical Era
+production_cost: 400
+requires:
+- name: Mathematics
+  kind: tech
+  era: Classical Era
+  science_cost: 200
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Mathematics
+effects:
+- +2 Food, +2 Gold, and +1 Production on all Desert tiles for this city (non-Floodplains)
+placement: Must be built on Desert or Floodplains without Hills.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/petra.png

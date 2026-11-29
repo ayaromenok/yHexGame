@@ -1,0 +1,20 @@
+name: Mahabodhi Temple
+slug: mahabodhi-temple
+era: Classical Era
+production_cost: 400
+requires:
+- name: Theology
+  kind: civic
+  era: Classical Era
+  culture_cost: 120
+listed_as_units_governments_by:
+- Theology
+effects:
+- +4 Faith
+- Grant 2 Apostles
+- GS +2 Diplomatic Victory Points when built
+placement: Must be built on Woods adjacent to a Holy Site district with a Temple,
+  and player must have founded a religion.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/mahabodhi-temple.png

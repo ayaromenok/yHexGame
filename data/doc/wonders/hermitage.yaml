@@ -1,0 +1,20 @@
+name: Hermitage
+slug: hermitage
+era: Industrial Era
+production_cost: 1450
+requires:
+- name: Natural History
+  kind: civic
+  era: Industrial Era
+  culture_cost:
+    vanilla: 870
+    gathering_storm: 1050
+listed_as_units_governments_by:
+- Natural History
+effects:
+- +3 Artist points per turn
+- +4 Landscape Great Works of Art slots
+placement: Must be built next to a River on a non-Desert and non-Tundra tile.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/hermitage.png

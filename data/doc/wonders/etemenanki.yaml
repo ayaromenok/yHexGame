@@ -1,0 +1,21 @@
+name: Etemenanki
+slug: etemenanki
+era: Ancient Era
+production_cost: 220
+requires:
+- name: Writing
+  kind: tech
+  era: Ancient Era
+  science_cost: 50
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Writing
+effects:
+- +2 Science and +1 Production to all Marsh tiles in your empire.
+- +1 Science and +1 Production on all Floodplains tiles in this city.
+- +2 Science
+placement: Must be built on Floodplains or Marsh.
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Portugal Pack
+icon: ./icons/etemenanki.png

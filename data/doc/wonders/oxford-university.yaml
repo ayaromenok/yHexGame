@@ -1,0 +1,23 @@
+name: Oxford University
+slug: oxford-university
+era: Industrial Era
+production_cost: 1240
+requires:
+- name: Scientific Theory
+  kind: tech
+  era: Industrial Era
+  science_cost:
+    vanilla: 845
+    gathering_storm: 930
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Scientific Theory
+effects:
+- +3 Scientist points per turn
+- +2 Great Work of Writing Great Works of Writing slots
+- +20% Science in city, and awards 2 randomly chosen free technologies when completed.
+placement: Must be built on flat Grasslands or Plains adjacent to a Campus district
+  with a University.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/oxford-university.png

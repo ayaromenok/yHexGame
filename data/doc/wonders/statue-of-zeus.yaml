@@ -1,0 +1,19 @@
+name: Statue of Zeus
+slug: statue-of-zeus
+era: Classical Era
+production_cost: 400
+requires:
+- name: Military Training
+  kind: civic
+  era: Classical Era
+  culture_cost: 120
+listed_as_units_governments_by:
+- Military Training
+effects:
+- +3 Gold
+- Grants 3 Spearmen, 3 Archers, and a Battering Ram.
+- +50% Production towards anti-cavalry units across your civilization.
+placement: Must be built on flat land adjacent to an Encampment with a Barracks.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/statue-of-zeus.png

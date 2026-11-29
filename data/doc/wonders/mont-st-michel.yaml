@@ -1,0 +1,22 @@
+name: Mont St. Michel
+slug: mont-st-michel
+era: Medieval Era
+production_cost: 710
+requires:
+- name: Divine Right
+  kind: civic
+  era: Medieval Era
+  culture_cost:
+    vanilla: 290
+    gathering_storm: 340
+listed_as_units_governments_by:
+- Divine Right
+effects:
+- +2 Faith
+- +2 Relic Relic slots
+- All Apostles you create gain the Martyr ability in addition to a second ability
+  you choose normally.
+placement: Must be built on Floodplains or Marsh.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/mont-st-michel.png

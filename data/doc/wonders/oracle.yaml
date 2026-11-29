@@ -1,0 +1,21 @@
+name: Oracle
+slug: oracle
+era: Ancient Era
+production_cost: 290
+requires:
+- name: Mysticism
+  kind: civic
+  era: Ancient Era
+  culture_cost: 50
+listed_as_units_governments_by:
+- Mysticism
+effects:
+- +1 Culture
+- +1 Faith
+- Patronage of Great People costs 25% less Faith.
+- Districts in this city provide +2 Great Person points of their type.
+- 'GS In Heroes and Legends mode: Recalling heroes costs 15% less Faith'
+placement: Must be built on Hills.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/oracle.png

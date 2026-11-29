@@ -1,0 +1,22 @@
+name: Great Library
+slug: great-library
+era: Classical Era
+production_cost: 400
+requires:
+- name: Recorded History
+  kind: civic
+  era: Classical Era
+  culture_cost: 175
+listed_as_units_governments_by:
+- Recorded History
+effects:
+- +2 Science
+- +1 Scientist point per turn
+- +2 Writing Great Works of Writing slots
+- Receives boost to all Ancient and Classical era technologies.
+- R&F GS +1 Writer point per turn
+- R&F GS Receive a random tech boost after another player recruits a Great Scientist.
+placement: Must be built on flat land adjacent to a Campus with a Library.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/great-library.png

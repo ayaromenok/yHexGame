@@ -1,0 +1,21 @@
+name: Terracotta Army
+slug: terracotta-army
+era: Classical Era
+production_cost: 400
+requires:
+- name: Construction
+  kind: tech
+  era: Classical Era
+  science_cost: 200
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Construction
+effects:
+- +2 General points per turn
+- All current land units gain a Promotion level.
+- All Archaeologists from the owner may enter foreign lands without Open Borders.
+placement: Must be built on flat Grassland or Plains adjacent to an Encampment district
+  with a Barracks or Stable.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/terracotta-army.png

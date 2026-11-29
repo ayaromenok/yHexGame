@@ -1,0 +1,24 @@
+name: Meenakshi Temple
+slug: meenakshi-temple
+era: Medieval Era
+production_cost: 710
+requires:
+- name: Civil Service
+  kind: civic
+  era: Medieval Era
+  culture_cost:
+    vanilla: 275
+    gathering_storm: 300
+listed_as_units_governments_by:
+- Civil Service
+effects:
+- +3 Faith
+- Grants 2 Gurus
+- Gurus are 30% cheaper to purchase.
+- Religious units adjacent to Gurus gain +5 Religious Strength Religious Strength
+  in Theological Combat and +1 Movement.
+placement: Must be built adjacent to a Holy Site district, and player must have founded
+  a religion.
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/meenakshi-temple.png

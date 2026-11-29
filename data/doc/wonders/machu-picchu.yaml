@@ -1,0 +1,20 @@
+name: Machu Picchu
+slug: machu-picchu
+era: Classical Era
+production_cost: 400
+requires:
+- name: Engineering
+  kind: tech
+  era: Classical Era
+  science_cost: 200
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Engineering
+effects:
+- +4 Gold
+- Mountain tiles provide a standard adjacency bonus to Commercial Hub, Theater Square
+  and Industrial Zone districts in all cities.
+placement: Must be built on a Mountain tile that does not contain a Volcano.
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/machu-picchu.png

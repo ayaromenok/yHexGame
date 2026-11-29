@@ -1,0 +1,20 @@
+name: Pyramids
+slug: pyramids
+era: Ancient Era
+production_cost: 220
+requires:
+- name: Masonry
+  kind: tech
+  era: Ancient Era
+  science_cost: 80
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Masonry
+effects:
+- +2 Culture
+- Grants a free Builder.
+- All Builders earn one extra Build Charge build charge.
+placement: Must be built on Desert (including Floodplains) without Hills.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/pyramids.png

@@ -1,0 +1,20 @@
+name: Statue of Liberty
+slug: statue-of-liberty
+era: Industrial Era
+production_cost: 1240
+requires:
+- name: Civil Engineering
+  kind: civic
+  era: Industrial Era
+  culture_cost:
+    vanilla: 920
+    gathering_storm: 1010
+effects:
+- R&F Grants 2 Settlers.
+- GS +4 Diplomatic Victory points when built.
+- All your cities within 6 tiles are 100% Loyal.
+placement: Must be built on a Coast adjacent to land and a Harbor. Cannot be built
+  on a Lake.
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/statue-of-liberty.png

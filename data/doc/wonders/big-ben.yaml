@@ -1,0 +1,24 @@
+name: Big Ben
+slug: big-ben
+era: Industrial Era
+production_cost: 1450
+requires:
+- name: Economics
+  kind: tech
+  era: Industrial Era
+  science_cost:
+    vanilla: 970
+    gathering_storm: 1070
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Economics
+effects:
+- +6 Gold
+- +3 Merchant points per turn
+- +1 Economic Policy Economic policy slot
+- Upon construction the treasury is increased by 100% (GS 50%).
+placement: Must be built next to a River adjacent to a Commercial Hub district with
+  a Bank.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/big-ben.png

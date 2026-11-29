@@ -1,0 +1,22 @@
+name: Cristo Redentor
+slug: cristo-redentor
+era: Modern Era
+production_cost: 1620
+requires:
+- name: Mass Media
+  kind: civic
+  era: Modern Era
+  culture_cost:
+    vanilla: 1410
+    gathering_storm: 1540
+listed_as_units_governments_by:
+- Mass Media
+effects:
+- +4 Culture
+- Tourism output from Relic Relics and Holy Cities is not diminished by other civilizations
+  who have researched The Enlightenment civic.
+- Doubles Tourism output of Seaside Resorts across your civilization.
+placement: Must be built on Hills.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/cristo-redentor.png

@@ -1,0 +1,24 @@
+name: Broadway
+slug: broadway
+era: Modern Era
+production_cost: 1620
+requires:
+- name: Mass Media
+  kind: civic
+  era: Modern Era
+  culture_cost:
+    vanilla: 1410
+    gathering_storm: 1540
+listed_as_units_governments_by:
+- Mass Media
+effects:
+- +3 Writer points per turn.
+- +3 Musician points per turn.
+- +1 Great Work of Writing Great Work of Writing slot.
+- +2 Music Great Work of Music slot.
+- +20% Culture in that city
+- Gain a free random Atomic Era civic boost
+placement: Must be built on flat land next to a Theater Square district.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/broadway.png

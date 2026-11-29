@@ -1,0 +1,20 @@
+name: Colosseum
+slug: colosseum
+era: Classical Era
+production_cost: 400
+requires:
+- name: Games and Recreation
+  kind: civic
+  era: Classical Era
+  culture_cost: 110
+listed_as_units_governments_by:
+- Games and Recreation
+effects:
+- +2 Culture and +3 Amenities to this city and all cities within 6 tiles
+- R&F +2 Culture, +2 Amenities and +2 Loyalty to each City Center within 6 tiles
+placement: Must be built on flat land adjacent to an Entertainment Complex district.
+  R&F Must be built on flat land adjacent to an Entertainment Complex district with
+  an Arena.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/colosseum.png

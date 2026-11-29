@@ -1,0 +1,21 @@
+name: Forbidden City
+slug: forbidden-city
+era: Renaissance Era
+production_cost: 920
+requires:
+- name: Printing
+  kind: tech
+  era: Renaissance Era
+  science_cost:
+    vanilla: 540
+    gathering_storm: 600
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Printing
+effects:
+- +5 Culture
+- +1 Wildcard Wildcard policy slot
+placement: Must be built on flat land adjacent to City Center.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/forbidden-city.png

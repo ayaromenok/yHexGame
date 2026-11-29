@@ -1,0 +1,22 @@
+name: Kilwa Kisiwani
+slug: kilwa-kisiwani
+era: Medieval Era
+production_cost: 710
+requires:
+- name: Machinery
+  kind: tech
+  era: Medieval Era
+  science_cost: 300
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Machinery
+effects:
+- +3 Envoys when built
+- When you are the Suzerain of a City-state this city gains a +15% boost to the yield
+  provided by that City-state.
+- If you are the Suzerain of 2 or more City-states of that type an additional 15%
+  boost is given to all your cities.
+placement: Must be built on a flat tile adjacent to a Coast.
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/kilwa-kisiwani.png

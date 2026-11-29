@@ -1,0 +1,23 @@
+name: Potala Palace
+slug: potala-palace
+era: Renaissance Era
+production_cost: 1060
+requires:
+- name: Astronomy
+  kind: tech
+  era: Renaissance Era
+  science_cost:
+    vanilla: 660
+    gathering_storm: 730
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Astronomy
+effects:
+- +2 Culture
+- +3 Faith
+- +1 Diplomatic Policy Diplomatic policy slot
+- GS +1 Diplomatic Victory Point when built.
+placement: Must be built on a Hill adjacent to a Mountain.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/potala-palace.png

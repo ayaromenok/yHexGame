@@ -1,0 +1,21 @@
+name: Venetian Arsenal
+slug: venetian-arsenal
+era: Renaissance Era
+production_cost: 920
+requires:
+- name: Mass Production
+  kind: tech
+  era: Renaissance Era
+  science_cost:
+    vanilla: 540
+    gathering_storm: 600
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Mass Production
+effects:
+- +2 Engineer points per turn
+- Receive a second naval unit each time you train a naval unit.
+placement: Must be built on the Coast and adjacent to an Industrial Zone district.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/venetian-arsenal.png

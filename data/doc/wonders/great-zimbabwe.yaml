@@ -1,0 +1,23 @@
+name: Great Zimbabwe
+slug: great-zimbabwe
+era: Renaissance Era
+production_cost: 920
+requires:
+- name: Banking
+  kind: tech
+  era: Renaissance Era
+  science_cost:
+    vanilla: 540
+    gathering_storm: 600
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Banking
+effects:
+- +5 Gold
+- +2 Merchant points per turn.
+- +1 Trade Route capacity. Your Trade Routes from this city get +2 Gold for every
+  Bonus resource in this city's territory.
+placement: Must be built adjacent to Cattle and a Commercial Hub district with a Market.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/great-zimbabwe.png

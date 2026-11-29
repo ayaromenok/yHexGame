@@ -1,0 +1,21 @@
+name: St. Basil's Cathedral
+slug: st-basil-s-cathedral
+era: Renaissance Era
+production_cost: 920
+requires:
+- name: Reformed Church
+  kind: civic
+  era: Renaissance Era
+  culture_cost:
+    vanilla: 400
+    gathering_storm: 440
+listed_as_units_governments_by:
+- Reformed Church
+effects:
+- +3 Relic Relic slots.
+- +100% Tourism Religious Tourism from this city.
+- +1 Food, +1 Production and +1 Culture from all Tundra tiles for this city.
+placement: Must be built adjacent to a City Center
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/st-basil-s-cathedral.png

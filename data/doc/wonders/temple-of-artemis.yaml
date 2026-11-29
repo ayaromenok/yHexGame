@@ -1,0 +1,20 @@
+name: Temple of Artemis
+slug: temple-of-artemis
+era: Ancient Era
+production_cost: 180
+requires:
+- name: Archery
+  kind: tech
+  era: Ancient Era
+  science_cost: 50
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Archery
+effects:
+- +4 Food
+- +3 Housing
+- Each Camp, Pasture, and Plantation within 4 tiles provides +1 Amenity.
+placement: Must be built next to a Camp.
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/temple-of-artemis.png

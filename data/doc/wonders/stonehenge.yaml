@@ -1,0 +1,20 @@
+name: Stonehenge
+slug: stonehenge
+era: Ancient Era
+production_cost: 180
+requires:
+- name: Astrology
+  kind: tech
+  era: Ancient Era
+  science_cost: 50
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Astrology
+effects:
+- +2 Faith
+- Grants a free Prophet.
+- Prophets may found a religion on Stonehenge instead of a Holy Site.
+placement: Must be built on flat land adjacent to Stone.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/stonehenge.png

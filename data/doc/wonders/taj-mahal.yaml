@@ -1,0 +1,20 @@
+name: Taj Mahal
+slug: taj-mahal
+era: Renaissance Era
+production_cost: 920
+requires:
+- name: Humanism
+  kind: civic
+  era: Renaissance Era
+  culture_cost:
+    vanilla: 540
+    gathering_storm: 600
+listed_as_units_governments_by:
+- Humanism
+effects:
+- +1 Era Score from Historic Moment earned after the wonder is complete if that Moment
+  is usually worth 2 or more Era Score.
+placement: Must be built next to a River.
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/taj-mahal.png

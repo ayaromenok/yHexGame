@@ -1,0 +1,26 @@
+name: Panama Canal
+slug: panama-canal
+era: Industrial Era
+production_cost: 920
+requires:
+- name: Steam Power
+  kind: tech
+  era: Industrial Era
+  science_cost:
+    vanilla: 970
+    gathering_storm: 1070
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Steam Power
+effects:
+- Upon completion 1 or 2 adjacent Canal districts are automatically constructed.
+- The Canal wonder tile can now be crossed by naval units.
+- +10 Gold
+placement: 'Must be built on a flat land tile where there are two adjacent tiles directly
+  across the build tile from one another the meets the following criteria: one adjacent
+  tile must be able to legally hold a Canal district connecting into the Panama Canal
+  construction tile; the other must be either a city, a water tile, or be another
+  tile that can hold a connecting Canal.'
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/panama-canal.png

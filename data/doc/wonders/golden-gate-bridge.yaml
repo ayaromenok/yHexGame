@@ -1,0 +1,27 @@
+name: Golden Gate Bridge
+slug: golden-gate-bridge
+era: Modern Era
+production_cost: 1620
+requires:
+- name: Combustion
+  kind: tech
+  era: Modern Era
+  science_cost:
+    vanilla: 1250
+    gathering_storm: 1370
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Combustion
+effects:
+- +3 Amenities from entertainment
+- +4 Appeal to all tiles in this city
+- +100% Tourism from improvements and National Parks in this city
+- Acts as a Modern Road and creates Modern Roads in land tiles on either end if not
+  present
+- Land units can cross without needing to disembark
+placement: Must be built on a Coast tile. The bridge must run straight across the
+  hex between two land tiles directly opposite one another. At least one water tile
+  must be present on both the left and right sides of the bridge.
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/golden-gate-bridge.png

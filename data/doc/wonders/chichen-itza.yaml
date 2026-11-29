@@ -1,0 +1,19 @@
+name: Chichen Itza
+slug: chichen-itza
+era: Medieval Era
+production_cost: 710
+requires:
+- name: Guilds
+  kind: civic
+  era: Medieval Era
+  culture_cost:
+    vanilla: 385
+    gathering_storm: 420
+listed_as_units_governments_by:
+- Guilds
+effects:
+- +2 Culture and +1 Production to all Rainforest tiles for this city
+placement: Must be built on Rainforest.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/chichen-itza.png

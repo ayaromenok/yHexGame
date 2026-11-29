@@ -1,0 +1,24 @@
+name: Torre de Belém
+slug: torre-de-belem
+era: Renaissance Era
+production_cost: 920
+requires:
+- name: Mercantilism
+  kind: civic
+  era: Renaissance Era
+  culture_cost:
+    vanilla: 655
+    gathering_storm: 720
+effects:
+- International Trade Routes from this city receive +2 Gold for every Luxury Resource
+  at the destination.
+- When Torre de Belém is constructed, cities not on your home continent receive the
+  lowest Production cost building they can currently construct.
+- +5 Gold
+- +1 Admiral point per turn
+placement: Must be built on Coast adjacent to land and a Harbor. Cannot be built on
+  a Lake.
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Portugal Pack
+icon: ./icons/torre-de-belem.png

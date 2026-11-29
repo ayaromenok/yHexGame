@@ -1,0 +1,20 @@
+name: Hanging Gardens
+slug: hanging-gardens
+era: Ancient Era
+production_cost: 180
+requires:
+- name: Irrigation
+  kind: tech
+  era: Ancient Era
+  science_cost: 50
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Irrigation
+effects:
+- Increases Growth by 15% in all cities.
+- +2 Housing
+- 'GS In Heroes and Legends mode: All Hero units have 10% increased Lifespan lifespan'
+placement: Must be built next to a River.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/hanging-gardens.png

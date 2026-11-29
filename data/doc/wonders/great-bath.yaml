@@ -1,0 +1,23 @@
+name: Great Bath
+slug: great-bath
+era: Ancient Era
+production_cost: 180
+requires:
+- name: Pottery
+  kind: tech
+  era: Ancient Era
+  science_cost: 25
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Pottery
+effects:
+- +3 Housing
+- +1 Amenity from entertainment
+- The Floodplains tiles along the river containing the wonder become immune to Flood
+  damage at the cost of reducing Food and Production bonuses from flooding by 50%
+- Floodplains tiles belonging to this city gain +1 Faith for each time Flood damage
+  is mitigated
+placement: Must be built on a Floodplains tile.
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/great-bath.png

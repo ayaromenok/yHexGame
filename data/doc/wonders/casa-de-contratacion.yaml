@@ -1,0 +1,23 @@
+name: Casa de Contratación
+slug: casa-de-contratacion
+era: Renaissance Era
+production_cost: 920
+requires:
+- name: Cartography
+  kind: tech
+  era: Renaissance Era
+  science_cost:
+    vanilla: 540
+    gathering_storm: 600
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Cartography
+effects:
+- +3 Merchant points per turn
+- Gain 3 Governor promotions
+- All your cities on your non-home continent with a Governor gain +15% Production,
+  +15% Faith and +15% Gold.
+placement: Must be built adjacent to a Government Plaza.
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/casa-de-contratacion.png

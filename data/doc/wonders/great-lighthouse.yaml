@@ -1,0 +1,21 @@
+name: Great Lighthouse
+slug: great-lighthouse
+era: Classical Era
+production_cost: 290
+requires:
+- name: Celestial Navigation
+  kind: tech
+  era: Classical Era
+  science_cost: 120
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Celestial Navigation
+effects:
+- +3 Gold
+- +1 Admiral point per turn
+- +1 Movement for all naval units.
+placement: Must be built on the Coast and adjacent to land and a Harbor district with
+  a Lighthouse.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/great-lighthouse.png

@@ -1,0 +1,20 @@
+name: Kotoku-in
+slug: kotoku-in
+era: Medieval Era
+production_cost: 710
+requires:
+- name: Divine Right
+  kind: civic
+  era: Medieval Era
+  culture_cost:
+    vanilla: 290
+    gathering_storm: 340
+listed_as_units_governments_by:
+- Divine Right
+effects:
+- +20% Faith in this city
+- Grants 4 Warrior Monks.
+placement: Must be built adjacent to a Holy Site with a Temple.
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/kotoku-in.png

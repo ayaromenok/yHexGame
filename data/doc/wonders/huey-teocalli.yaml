@@ -1,0 +1,20 @@
+name: Huey Teocalli
+slug: huey-teocalli
+era: Medieval Era
+production_cost: 710
+requires:
+- name: Military Tactics
+  kind: tech
+  era: Medieval Era
+  science_cost: 300
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Military Tactics
+effects:
+- +1 Amenity from Entertainment for each adjacent lake tile. +1 Food and +1 Production
+  for each Lake tile in your empire
+placement: Must be built on a Lake tile adjacent to land.
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Aztec Civilization Pack
+icon: ./icons/huey-teocalli.png

@@ -1,0 +1,22 @@
+name: Angkor Wat
+slug: angkor-wat
+era: Medieval Era
+production_cost: 710
+requires:
+- name: Medieval Faires
+  kind: civic
+  era: Medieval Era
+  culture_cost:
+    vanilla: 385
+    gathering_storm: 420
+listed_as_units_governments_by:
+- Medieval Faires
+effects:
+- +2 Faith
+- +1 Citizen Population in all current cities when built.
+- +1 Housing in all cities.
+placement: Must be built adjacent to an Aqueduct district.
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Khmer and Indonesia Civilization & Scenario Pack
+icon: ./icons/angkor-wat.png

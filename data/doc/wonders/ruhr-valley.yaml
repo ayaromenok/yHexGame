@@ -1,0 +1,22 @@
+name: Ruhr Valley
+slug: ruhr-valley
+era: Industrial Era
+production_cost: 1240
+requires:
+- name: Industrialization
+  kind: tech
+  era: Industrial Era
+  science_cost:
+    vanilla: 845
+    gathering_storm: 930
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Industrialization
+effects:
+- +20% Production in this city, and +1 Production for each Mine and Quarry in this
+  city.
+placement: Must be built along a River adjacent to an Industrial Zone district with
+  a Factory.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/ruhr-valley.png

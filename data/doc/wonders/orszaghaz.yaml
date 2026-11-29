@@ -1,0 +1,21 @@
+name: Országház
+slug: orszaghaz
+era: Industrial Era
+production_cost: 920
+requires:
+- name: Sanitation
+  kind: tech
+  era: Industrial Era
+  science_cost:
+    vanilla: 970
+    gathering_storm: 1070
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Sanitation
+effects:
+- +4 Culture
+- +100% Diplomatic Favor per turn from starting a turn as a Suzerain of a city-state.
+placement: Must be built on a River.
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/orszaghaz.png

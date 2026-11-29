@@ -1,0 +1,20 @@
+name: Sydney Opera House
+slug: sydney-opera-house
+era: Atomic Era
+production_cost: 1850
+requires:
+- name: Cultural Heritage
+  kind: civic
+  era: Atomic Era
+  culture_cost: 1955
+listed_as_units_governments_by:
+- Cultural Heritage
+effects:
+- +8 Culture
+- +5 Musician points per turn
+- +3 Music Great Works of Music slots
+placement: Must be built on Coast adjacent to land and a Harbor. Cannot be built on
+  a Lake.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/sydney-opera-house.png

@@ -1,0 +1,20 @@
+name: Eiffel Tower
+slug: eiffel-tower
+era: Modern Era
+production_cost: 1620
+requires:
+- name: Steel
+  kind: tech
+  era: Modern Era
+  science_cost:
+    vanilla: 1140
+    gathering_storm: 1250
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Steel
+effects:
+- All tiles in your civilization gain +2 Appeal
+placement: Must be built on flat land adjacent to City Center.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/eiffel-tower.png

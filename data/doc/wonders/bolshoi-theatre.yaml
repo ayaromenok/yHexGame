@@ -1,0 +1,23 @@
+name: Bolshoi Theatre
+slug: bolshoi-theatre
+era: Industrial Era
+production_cost: 1240
+requires:
+- name: Opera and Ballet
+  kind: civic
+  era: Industrial Era
+  culture_cost:
+    vanilla: 725
+    gathering_storm: 800
+listed_as_units_governments_by:
+- Opera and Ballet
+effects:
+- +2 Writer points per turn.
+- +2 Musician points per turn.
+- +1 Great Work of Writing Great Work of Writing slot.
+- +1 Music Great Work of Music slot.
+- Awards 2 randomly-chosen free civics when completed.
+placement: Must be built on flat land adjacent to a Theater Square district.
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/bolshoi-theatre.png

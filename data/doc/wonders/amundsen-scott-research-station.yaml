@@ -1,0 +1,26 @@
+name: Amundsen-Scott Research Station
+slug: amundsen-scott-research-station
+era: Atomic Era
+production_cost: 1620
+requires:
+- name: Cold War
+  kind: civic
+  era: Atomic Era
+  culture_cost: 2185
+requires_gathering_storm:
+- name: Rapid Deployment
+  kind: civic
+  era: Atomic Era
+  culture_cost: 2415
+listed_as_units_governments_by:
+- Cold War
+- Rapid Deployment
+effects:
+- +5 Scientist points per turn
+- +20% Science and +10% Production in all cities. Yields are doubled if there are
+  5 Snow or Snow Hill tiles within 3 tiles of a city owned by this player.
+placement: Must be built on a Snow or a Snow Hills tile next to Campus with a Research
+  Lab.
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/amundsen-scott-research-station.png

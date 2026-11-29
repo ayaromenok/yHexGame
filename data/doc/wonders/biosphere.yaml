@@ -1,0 +1,26 @@
+name: Biosphère
+slug: biosphere
+era: Atomic Era
+production_cost: 1740
+requires:
+- name: Synthetic Materials
+  kind: tech
+  era: Atomic Era
+  science_cost:
+    vanilla: 1580
+    gathering_storm: 1660
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Synthetic Materials
+effects:
+- +1 Appeal to tiles adjacent to Rainforest and Marsh in your empire.
+- Vanilla and R&F When completed receive 100 Science for every Marsh, Rainforest,
+  and Woods in this city.
+- GS +200% Power for all Offshore Wind Farms, Solar Farms, Wind Farms, Geothermal
+  Plants, and Hydroelectric Dams. This building and these improvements provide Tourism
+  equal to their Power.
+placement: Must be built next to a River adjacent to a Neighborhood.
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Byzantium & Gaul Pack
+icon: ./icons/biosphere.png
