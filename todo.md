@@ -1,0 +1,1 @@
+Create a Hexagonal 2D turn-based strategic game prototype in Godot Engine. Use project in ./godot directory as start point. Use cube coordinates. Implement test map with 6x9 tiles with 4 types: green,yellow,blue,white. Place them randomly. Implement user-controled avatar, which can move to nearest tile by mouse or numeric keyboard.
