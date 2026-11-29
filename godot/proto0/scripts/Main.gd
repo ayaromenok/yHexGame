@@ -2,25 +2,68 @@ class_name Main
 extends Control
 ## yHexGame prototype — hexagonal, turn-based strategic map.
 ##
-## - 6 rows x 9 columns of pointy-top hexagonal tiles (cube coordinates).
-## - 4 random tile types: green, yellow, blue, white.
+## - 20 rows x 10 columns of pointy-top hexagonal tiles (cube coordinates).
+## - Landscape per ../../doc/proto0/landscape.md:
+##     passable:     flat, hill
+##     not passable: rock, lake, sea, swamp
+##     additional:   river (edge of passable hexes only), and passages over
+##                   river/rock/swamp: ford, bridge, tunnel, mountain pass,
+##                   swamp path
 ## - User-controlled avatar moves one tile per turn (mouse click or
-##   numeric keyboard).
+##   numeric keyboard). Only passable tiles are enterable.
 
-const COLS := 9
-const ROWS := 6
-const HEX_SIZE := 46.0
+const COLS := 20
+const ROWS := 10
+const HEX_SIZE := 42.0
 const SQRT3 := 1.7320508075688772
+const MAP_SEED := 20261129
 
-enum TileType { GREEN, YELLOW, BLUE, WHITE }
+enum Landscape {
+    FLAT,        ## 0
+    HILL,        ## 1
+    ROCK,        ## 2
+    LAKE,        ## 3
+    SEA,         ## 4
+    SWAMP,       ## 5
+    RIVER,       ## 6
+    FORD,        ## 7  -- passage over river
+    BRIDGE,      ## 8  -- passage over river
+    TUNNEL,      ## 9  -- passage over rock
+    MOUNTAIN_PASS, ## 10 -- passage over rock
+    SWAMP_PATH   ## 11 -- passage over swamp
+}
 
-const TILE_COLORS := [
-    Color("3fa34d"),
-    Color("e8c53a"),
-    Color("3d7bd6"),
-    Color("e9e9e9"),
+const LANDSCAPE_COLORS := [
+    Color("#3fa34d"),  # FLAT — green
+    Color("#a97e3f"),  # HILL — tan-brown
+    Color("#8d8b92"),  # ROCK — gray
+    Color("#4d8ecf"),  # LAKE — mid blue
+    Color("#27548f"),  # SEA — deep blue
+    Color("#5a6e3e"),  # SWAMP — dark olive
+    Color("#54b0e8"),  # RIVER — light blue
+    Color("#e0c078"),  # FORD — sandy bed
+    Color("#9a6a3f"),  # BRIDGE — wood
+    Color("#6f5b4a"),  # TUNNEL — dark earth
+    Color("#b8a06f"),  # MOUNTAIN PASS — warm tan rock
+    Color("#7a6d4f"),  # SWAMP PATH — dark track
 ]
-const TILE_NAMES := ["GREEN", "YELLOW", "BLUE", "WHITE"]
+const LANDSCAPE_NAMES := [
+    "FLAT", "HILL", "ROCK", "LAKE", "SEA", "SWAMP", "RIVER",
+    "FORD", "BRIDGE", "TUNNEL", "MOUNTAIN PASS", "SWAMP PATH"
+]
+
+# Passable tiles — the 2 base passable types plus all 5 passage types.
+const PASSABLE_INDICES := [
+    Landscape.FLAT, Landscape.HILL,
+    Landscape.FORD, Landscape.BRIDGE, Landscape.TUNNEL,
+    Landscape.MOUNTAIN_PASS, Landscape.SWAMP_PATH
+]
+
+# Legend order: passable/passage row first, blocked row second.
+const LEGEND_PASS := [Landscape.FLAT, Landscape.HILL, Landscape.FORD, Landscape.BRIDGE,
+    Landscape.TUNNEL, Landscape.MOUNTAIN_PASS, Landscape.SWAMP_PATH]
+const LEGEND_BLOCK := [Landscape.ROCK, Landscape.LAKE, Landscape.SEA, Landscape.SWAMP, Landscape.RIVER]
+
 # numpad / digit keys -> axial direction to move (pointy-top orientation)
 const DIR_KEYS := {
     KEY_4: Vector3i(-1, 0, 1),   # left
@@ -37,7 +80,7 @@ const DIR_KEYS := {
     KEY_KP_3: Vector3i(-1, 1, 0),
 }
 
-var tiles: Dictionary = {}      # "q,r" -> TileType
+var tiles: Dictionary = {}      # "q,r" -> Landscape
 var avatar_cube: Vector3i = Vector3i(4, 2, -6)
 var avatar_pos: Vector2 = Vector2.ZERO
 var avatar_target_pos: Vector2 = Vector2.ZERO
@@ -55,6 +98,16 @@ var invalid_flash_timer := 0.0
 var info_label: Label
 var controls_label: Label
 
+# --- static landscape helpers -------------------------------------------
+
+static func is_passable(type: int) -> bool:
+    return type in PASSABLE_INDICES
+
+static func is_passage(type: int) -> bool:
+    return type == Landscape.FORD or type == Landscape.BRIDGE or type == Landscape.TUNNEL or type == Landscape.MOUNTAIN_PASS or type == Landscape.SWAMP_PATH
+
+# --- lifecycle ----------------------------------------------------------
+
 func _ready() -> void:
     rebuild_map()
     layout_origin()
@@ -70,35 +123,45 @@ func _make_hud() -> void:
     var hud_root := Control.new()
     hud_root.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
     hud_root.position = Vector2(14, 12)
-    hud_root.size = Vector2(740, 116)
+    hud_root.size = Vector2(862, 116)
 
     var panel := ColorRect.new()
     panel.color = Color(0.055, 0.063, 0.09, 0.78)
-    panel.size = Vector2(736, 112)
+    panel.size = Vector2(858, 112)
     hud_root.add_child(panel)
 
     var title := Label.new()
-    title.text = "yHexGame  ·  hexagonal turn-based prototype"
-    title.add_theme_font_size_override("font_size", 20)
+    title.text = "yHexGame  ·  20x10 hexagonal turn-based prototype"
+    title.add_theme_font_size_override("font_size", 18)
     title.add_theme_color_override("font_color", Color("#ffd54a"))
-    title.position = Vector2(16, 8)
-    title.size = Vector2(704, 28)
+    title.position = Vector2(16, 6)
+    title.size = Vector2(830, 26)
     hud_root.add_child(title)
 
-    info_label = _hud_label("", 15, Color.WHITE, Vector2(16, 40), Vector2(704, 22))
+    info_label = _hud_label("", 15, Color.WHITE, Vector2(16, 30), Vector2(830, 22))
     hud_root.add_child(info_label)
 
-    # Legend (colored chip + name per tile type)
-    for i in range(4):
-        var x := 16.0 + i * 168.0
-        var chip := _hud_label("■", 15, TILE_COLORS[i], Vector2(x, 70), Vector2(20, 18))
+    # Legend row 1 — passable types + passages
+    for i in range(LEGEND_PASS.size()):
+        var t: int = LEGEND_PASS[i]
+        var x := 16.0 + i * 118.0
+        var chip := _hud_label("■", 13, LANDSCAPE_COLORS[t], Vector2(x, 54), Vector2(18, 16))
         hud_root.add_child(chip)
-        var name_lbl := _hud_label(TILE_NAMES[i], 12, Color("#cfd3dd"), Vector2(x + 22.0, 71), Vector2(140, 16))
+        var name_lbl := _hud_label(LANDSCAPE_NAMES[t], 10, Color("#cfd3dd"), Vector2(x + 20.0, 55), Vector2(96, 14))
+        hud_root.add_child(name_lbl)
+
+    # Legend row 2 — blocked types
+    for i in range(LEGEND_BLOCK.size()):
+        var t: int = LEGEND_BLOCK[i]
+        var x := 16.0 + i * 118.0
+        var chip := _hud_label("■", 13, LANDSCAPE_COLORS[t], Vector2(x, 76), Vector2(18, 16))
+        hud_root.add_child(chip)
+        var name_lbl := _hud_label(LANDSCAPE_NAMES[t], 10, Color("#cfd3dd"), Vector2(x + 20.0, 77), Vector2(96, 14))
         hud_root.add_child(name_lbl)
 
     controls_label = _hud_label(
         "Mouse: click a tile (one step toward it)   |   Numpad: 4/6 left/right · 7/9 up-diagonals · 1/3 down-diagonals   |   R: reset   |   Q: quit",
-        11, Color("#b8bcc8"), Vector2(16, 96), Vector2(704, 14))
+        10, Color("#b8bcc8"), Vector2(16, 98), Vector2(830, 14))
     hud_root.add_child(controls_label)
 
     add_child(hud_root)
@@ -118,20 +181,132 @@ func _update_hud() -> void:
     var type_idx: int = tiles.get("%d,%d" % [avatar_cube.x, avatar_cube.y], -1)
     var type_name := "?"
     if type_idx >= 0:
-        type_name = TILE_NAMES[type_idx]
+        type_name = LANDSCAPE_NAMES[type_idx]
     var extra := ""
     if invalid_flash_timer > 0.0:
-        extra = "   —  not a valid tile!"
+        extra = "   —  not passable!"
     info_label.text = "Turn: %d     Avatar: (q=%d, r=%d, s=%d)     Tile: %s%s" % [
         turn, avatar_cube.x, avatar_cube.y, avatar_cube.z, type_name, extra
     ]
 
+# --- map generation ------------------------------------------------------
+
 func rebuild_map() -> void:
-    randomize()
+    seed(MAP_SEED)   # deterministic test map
     tiles.clear()
     for q in range(COLS):
         for r in range(ROWS):
-            tiles["%d,%d" % [q, r]] = randi() % 4
+            tiles["%d,%d" % [q, r]] = Landscape.FLAT
+
+    # Hills (passable)
+    for i in range(24):
+        var q := 2 + randi() % (COLS - 4)
+        var r := 1 + randi() % (ROWS - 2)
+        tiles["%d,%d" % [q, r]] = Landscape.HILL
+
+    # Blocked regions
+    _place_blob(Landscape.ROCK, 3, 5)
+    _place_blob(Landscape.LAKE, 2, 4)
+    _place_blob(Landscape.SWAMP, 2, 4)
+    _place_sea()
+
+    # Rivers on the edge of passable hexes
+    var rivers: Array[Vector3i] = _place_rivers(5)
+
+    # Passages over river / rock / swamp
+    if rivers.size() >= 2:
+        tiles["%d,%d" % [rivers[0].x, rivers[0].y]] = Landscape.FORD
+        tiles["%d,%d" % [rivers[1].x, rivers[1].y]] = Landscape.BRIDGE
+    var rock_tiles := _collect_type(Landscape.ROCK)
+    if len(rock_tiles) >= 1:
+        tiles["%d,%d" % [rock_tiles[0].x, rock_tiles[0].y]] = Landscape.TUNNEL
+    if len(rock_tiles) >= 2:
+        tiles["%d,%d" % [rock_tiles[1].x, rock_tiles[1].y]] = Landscape.MOUNTAIN_PASS
+    var swamp_tiles := _collect_type(Landscape.SWAMP)
+    if len(swamp_tiles) >= 1:
+        tiles["%d,%d" % [swamp_tiles[0].x, swamp_tiles[0].y]] = Landscape.SWAMP_PATH
+
+    # Guarantee the avatar home and BFS target are usable
+    tiles["4,2"] = Landscape.FLAT
+    tiles["5,2"] = Landscape.FLAT
+    tiles["19,9"] = Landscape.FLAT
+
+func _place_blob(type: int, count: int, size: int) -> void:
+    for i in range(count):
+        var q := 2 + randi() % (COLS - 4)
+        var r := 1 + randi() % (ROWS - 3)
+        var set: Array[Vector3i] = [Vector3i(q, r, -q - r)]
+        tiles["%d,%d" % [q, r]] = type
+        while set.size() < size:
+            var cur: Vector3i = set[randi() % set.size()]
+            var dir: Vector3i = HexMath.DIRECTIONS[randi() % 6]
+            var nq := cur.x + dir.x
+            var nr := cur.y + dir.y
+            if nq < 1 or nq >= COLS - 1 or nr < 1 or nr >= ROWS - 2:
+                continue
+            var nb := Vector3i(nq, nr, -nq - nr)
+            var dup := false
+            for p in set:
+                if p == nb:
+                    dup = true
+                    break
+            if dup:
+                continue
+            tiles["%d,%d" % [nq, nr]] = type
+            set.append(nb)
+
+func _place_sea() -> void:
+    # Sea strip along the bottom edge, away from the avatar home.
+    var start_col := 1 + randi() % 3   # columns 1..3 to 3..5
+    for q in range(start_col, start_col + 6):
+        if q < 0 or q >= COLS:
+            continue
+        tiles["%d,%d" % [q, ROWS - 1]] = Landscape.SEA
+        if randi() % 2 == 0:
+            tiles["%d,%d" % [q, ROWS - 2]] = Landscape.SEA
+
+func _place_rivers(count: int) -> Array[Vector3i]:
+    # A river is only allowed on the edge of passable hexes: it sits one
+    # step outside a passable tile, with a non-passable (or off-map) tile
+    # on the other side — i.e. it borders a passable region.
+    var rivers: Array[Vector3i] = []
+    for i in range(count):
+        var tries := 0
+        while tries < 40:
+            tries += 1
+            var q := 1 + randi() % (COLS - 2)
+            var r := 1 + randi() % (ROWS - 3)
+            var t: int = tiles["%d,%d" % [q, r]]
+            if not is_passable(t):
+                continue
+            var dir: Vector3i = HexMath.DIRECTIONS[randi() % 6]
+            var nq := q + dir.x
+            var nr := r + dir.y
+            if nq < 0 or nq >= COLS or nr < 0 or nr >= ROWS:
+                continue
+            var nt: int = tiles["%d,%d" % [nq, nr]]
+            if not is_passable(nt):
+                continue
+            # Other side must not be passable — keep the river on the edge
+            var dq := nq + dir.x
+            var dr := nr + dir.y
+            var far_passable := false
+            if dq >= 0 and dq < COLS and dr >= 0 and dr < ROWS:
+                far_passable = is_passable(tiles["%d,%d" % [dq, dr]])
+            if far_passable:
+                continue
+            tiles["%d,%d" % [nq, nr]] = Landscape.RIVER
+            rivers.append(Vector3i(nq, nr, -nq - nr))
+            break
+    return rivers
+
+func _collect_type(type: int) -> Array[Vector3i]:
+    var result: Array[Vector3i] = []
+    for q in range(COLS):
+        for r in range(ROWS):
+            if tiles.get("%d,%d" % [q, r], -1) == type:
+                result.append(Vector3i(q, r, -q - r))
+    return result
 
 func layout_origin() -> void:
     var visible_size := get_viewport().get_visible_rect().size
@@ -151,8 +326,15 @@ func layout_origin() -> void:
         top_margin + (visible_size.y - top_margin - grid_h) * 0.5 - min_pt.y
     )
 
+# --- tiles & movement ------------------------------------------------------
+
 func is_valid_tile(cube: Vector3i) -> bool:
     return cube.x >= 0 and cube.x < COLS and cube.y >= 0 and cube.y < ROWS
+
+func is_passable_tile(cube: Vector3i) -> bool:
+    if not is_valid_tile(cube):
+        return false
+    return is_passable(tiles.get(tile_key(cube), -1))
 
 func tile_key(cube: Vector3i) -> String:
     return "%d,%d" % [cube.x, cube.y]
@@ -161,14 +343,14 @@ func neighbors_of(cube: Vector3i) -> Array[Vector3i]:
     var result: Array[Vector3i] = []
     for dir in HexMath.DIRECTIONS:
         var nb := HexMath.add(cube, dir)
-        if is_valid_tile(nb):
+        if is_passable_tile(nb):
             result.append(nb)
     return result
 
 func find_path(from: Vector3i, to: Vector3i) -> Array[Vector3i]:
     if from == to:
         return []
-    if not is_valid_tile(to):
+    if not is_passable_tile(to):
         return []
     var came_from: Dictionary = {from: null}
     var frontier: Array[Vector3i] = [from]
@@ -178,7 +360,7 @@ func find_path(from: Vector3i, to: Vector3i) -> Array[Vector3i]:
         for cur in frontier:
             for nb in HexMath.DIRECTIONS:
                 var nb_cube := HexMath.add(cur, nb)
-                if not is_valid_tile(nb_cube):
+                if not is_passable_tile(nb_cube):
                     continue
                 if came_from.has(nb_cube):
                     continue
@@ -208,15 +390,22 @@ func _draw() -> void:
         for r in range(ROWS):
             var cube := Vector3i(q, r, -q - r)
             var center := HexMath.cube_to_pixel(cube, HEX_SIZE, origin)
-            var type_idx: int = tiles.get("%d,%d" % [q, r], 0)
+            var type_idx: int = tiles.get("%d,%d" % [q, r], Landscape.FLAT)
             var corners := HexMath.hexagon_corners(center, HEX_SIZE - 2.5)
             var polygon: PackedVector2Array = PackedVector2Array(corners)
-            draw_colored_polygon(polygon, TILE_COLORS[type_idx])
+            draw_colored_polygon(polygon, LANDSCAPE_COLORS[type_idx])
             for i in range(6):
                 draw_line(corners[i], corners[(i + 1) % 6], Color("#20242e"), 2.0, true)
+            # Passage band — reads as a crossing through a blocked feature
+            if is_passage(type_idx):
+                draw_line(
+                    center - Vector2(HEX_SIZE * 0.55, 0),
+                    center + Vector2(HEX_SIZE * 0.55, 0),
+                    Color("#f5e6c8", 0.85), 4.0, true
+                )
             # coordinate label (tiny, faint)
             draw_string(get_theme_default_font(), center - Vector2(0, 4), "%d,%d,%d" % [q, r, -q - r],
-                HORIZONTAL_ALIGNMENT_CENTER, -1, 9, Color(0, 0, 0, 0.42))
+                HORIZONTAL_ALIGNMENT_CENTER, -1, 8, Color(0, 0, 0, 0.42))
     # highlight reachable neighbor tiles
     if not is_moving:
         for nb in neighbors_of(avatar_cube):
@@ -266,7 +455,7 @@ func attempt_move(dir: Vector3i) -> void:
     if is_moving:
         return
     var target := HexMath.add(avatar_cube, dir)
-    if not is_valid_tile(target):
+    if not is_passable_tile(target):
         flash_invalid()
         return
     # keyboard move cancels mouse destination
@@ -277,7 +466,7 @@ func attempt_move(dir: Vector3i) -> void:
 func start_move(target_cube: Vector3i) -> void:
     if is_moving:
         return
-    if not is_valid_tile(target_cube):
+    if not is_passable_tile(target_cube):
         flash_invalid()
         return
     avatar_target_cube = target_cube
@@ -335,6 +524,11 @@ func _unhandled_input(event: InputEvent) -> void:
             has_last_target = false
             path_preview = []
             queue_redraw()
+            return
+        if not is_passable_tile(cube):
+            has_last_target = false
+            path_preview = []
+            flash_invalid()
             return
         if cube == avatar_cube:
             return
