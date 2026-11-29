@@ -2,12 +2,12 @@ class_name Main
 extends Control
 ## yHexGame prototype — hexagonal, turn-based strategic map.
 ##
-## - 20 rows x 10 columns of pointy-top hexagonal tiles (cube coordinates).
+## - 20 x 10 (columns x rows) of pointy-top hexagonal tiles (cube coordinates).
 ## - Landscape per ../../doc/proto0/landscape.md:
 ##     passable:     flat, hill
-##     not passable: rock, lake, sea, swamp
+##     not passable: mountain, lake, sea, swamp
 ##     additional:   river (edge of passable hexes only), and passages over
-##                   river/rock/swamp: ford, bridge, tunnel, mountain pass,
+##                   river/mountain/swamp: ford, bridge, tunnel, mountain pass,
 ##                   swamp path
 ## - User-controlled avatar moves one tile per turn (mouse click or
 ##   numeric keyboard). Only passable tiles are enterable.
@@ -17,26 +17,27 @@ const ROWS := 10
 const HEX_SIZE := 42.0
 const SQRT3 := 1.7320508075688772
 const MAP_SEED := 20261129
+const LEGEND_WIDTH := 204.0
 
 enum Landscape {
     FLAT,        ## 0
     HILL,        ## 1
-    ROCK,        ## 2
+    MOUNTAIN,    ## 2
     LAKE,        ## 3
     SEA,         ## 4
     SWAMP,       ## 5
     RIVER,       ## 6
     FORD,        ## 7  -- passage over river
     BRIDGE,      ## 8  -- passage over river
-    TUNNEL,      ## 9  -- passage over rock
-    MOUNTAIN_PASS, ## 10 -- passage over rock
+    TUNNEL,      ## 9  -- passage over mountain
+    MOUNTAIN_PASS, ## 10 -- passage over mountain
     SWAMP_PATH   ## 11 -- passage over swamp
 }
 
 const LANDSCAPE_COLORS := [
     Color("#3fa34d"),  # FLAT — green
     Color("#a97e3f"),  # HILL — tan-brown
-    Color("#8d8b92"),  # ROCK — gray
+    Color("#8d8b92"),  # MOUNTAIN — gray
     Color("#4d8ecf"),  # LAKE — mid blue
     Color("#27548f"),  # SEA — deep blue
     Color("#5a6e3e"),  # SWAMP — dark olive
@@ -48,7 +49,7 @@ const LANDSCAPE_COLORS := [
     Color("#7a6d4f"),  # SWAMP PATH — dark track
 ]
 const LANDSCAPE_NAMES := [
-    "FLAT", "HILL", "ROCK", "LAKE", "SEA", "SWAMP", "RIVER",
+    "FLAT", "HILL", "MOUNTAIN", "LAKE", "SEA", "SWAMP", "RIVER",
     "FORD", "BRIDGE", "TUNNEL", "MOUNTAIN PASS", "SWAMP PATH"
 ]
 
@@ -59,10 +60,10 @@ const PASSABLE_INDICES := [
     Landscape.MOUNTAIN_PASS, Landscape.SWAMP_PATH
 ]
 
-# Legend order: passable/passage row first, blocked row second.
+# Legend order: passable/passage types first, blocked types second.
 const LEGEND_PASS := [Landscape.FLAT, Landscape.HILL, Landscape.FORD, Landscape.BRIDGE,
     Landscape.TUNNEL, Landscape.MOUNTAIN_PASS, Landscape.SWAMP_PATH]
-const LEGEND_BLOCK := [Landscape.ROCK, Landscape.LAKE, Landscape.SEA, Landscape.SWAMP, Landscape.RIVER]
+const LEGEND_BLOCK := [Landscape.MOUNTAIN, Landscape.LAKE, Landscape.SEA, Landscape.SWAMP, Landscape.RIVER]
 
 # numpad / digit keys -> axial direction to move (pointy-top orientation)
 const DIR_KEYS := {
@@ -86,6 +87,7 @@ var avatar_pos: Vector2 = Vector2.ZERO
 var avatar_target_pos: Vector2 = Vector2.ZERO
 var avatar_target_cube: Vector3i = Vector3i(4, 2, -6)
 var origin: Vector2 = Vector2.ZERO
+var passable_home_tile := Vector3i(4, 2, -6)
 
 var turn := 0
 var is_moving := false
@@ -97,6 +99,8 @@ var invalid_flash_timer := 0.0
 # HUD nodes (created in _ready)
 var info_label: Label
 var controls_label: Label
+var hover_root: Control
+var hover_label: Label
 
 # --- static landscape helpers -------------------------------------------
 
@@ -120,51 +124,117 @@ func _ready() -> void:
     queue_redraw()
 
 func _make_hud() -> void:
+    # Top-left HUD — title / info / controls
     var hud_root := Control.new()
     hud_root.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
     hud_root.position = Vector2(14, 12)
-    hud_root.size = Vector2(862, 116)
+    hud_root.size = Vector2(700, 92)
 
     var panel := ColorRect.new()
     panel.color = Color(0.055, 0.063, 0.09, 0.78)
-    panel.size = Vector2(858, 112)
+    panel.size = Vector2(696, 88)
     hud_root.add_child(panel)
 
     var title := Label.new()
     title.text = "yHexGame  ·  20x10 hexagonal turn-based prototype"
     title.add_theme_font_size_override("font_size", 18)
     title.add_theme_color_override("font_color", Color("#ffd54a"))
-    title.position = Vector2(16, 6)
-    title.size = Vector2(830, 26)
+    title.position = Vector2(16, 8)
+    title.size = Vector2(664, 26)
     hud_root.add_child(title)
 
-    info_label = _hud_label("", 15, Color.WHITE, Vector2(16, 30), Vector2(830, 22))
+    info_label = _hud_label("", 15, Color.WHITE, Vector2(16, 38), Vector2(664, 22))
     hud_root.add_child(info_label)
-
-    # Legend row 1 — passable types + passages
-    for i in range(LEGEND_PASS.size()):
-        var t: int = LEGEND_PASS[i]
-        var x := 16.0 + i * 118.0
-        var chip := _hud_label("■", 13, LANDSCAPE_COLORS[t], Vector2(x, 54), Vector2(18, 16))
-        hud_root.add_child(chip)
-        var name_lbl := _hud_label(LANDSCAPE_NAMES[t], 10, Color("#cfd3dd"), Vector2(x + 20.0, 55), Vector2(96, 14))
-        hud_root.add_child(name_lbl)
-
-    # Legend row 2 — blocked types
-    for i in range(LEGEND_BLOCK.size()):
-        var t: int = LEGEND_BLOCK[i]
-        var x := 16.0 + i * 118.0
-        var chip := _hud_label("■", 13, LANDSCAPE_COLORS[t], Vector2(x, 76), Vector2(18, 16))
-        hud_root.add_child(chip)
-        var name_lbl := _hud_label(LANDSCAPE_NAMES[t], 10, Color("#cfd3dd"), Vector2(x + 20.0, 77), Vector2(96, 14))
-        hud_root.add_child(name_lbl)
 
     controls_label = _hud_label(
         "Mouse: click a tile (one step toward it)   |   Numpad: 4/6 left/right · 7/9 up-diagonals · 1/3 down-diagonals   |   R: reset   |   Q: quit",
-        10, Color("#b8bcc8"), Vector2(16, 98), Vector2(830, 14))
+        10, Color("#b8bcc8"), Vector2(16, 66), Vector2(664, 14))
     hud_root.add_child(controls_label)
 
     add_child(hud_root)
+
+    # Right side — map legend
+    var legend := Control.new()
+    legend.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
+    legend.offset_left = -(LEGEND_WIDTH - 20.0)
+    legend.offset_top = 12.0
+    legend.offset_right = -12.0
+    legend.offset_bottom = 396.0
+
+    var legend_panel := ColorRect.new()
+    legend_panel.color = Color(0.055, 0.063, 0.09, 0.82)
+    legend_panel.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    legend.add_child(legend_panel)
+
+    var legend_title := Label.new()
+    legend_title.text = "MAP LEGEND"
+    legend_title.add_theme_font_size_override("font_size", 16)
+    legend_title.add_theme_color_override("font_color", Color("#ffd54a"))
+    legend_title.position = Vector2(16, 10)
+    legend_title.size = Vector2(160, 24)
+    legend.add_child(legend_title)
+
+    var y := 40.0
+    y = _legend_header(legend, "PASSABLE", y)
+    for t in LEGEND_PASS:
+        _legend_row(legend, t, y)
+        y += 24.0
+    y += 6.0
+    y = _legend_header(legend, "BLOCKED", y)
+    for t in LEGEND_BLOCK:
+        _legend_row(legend, t, y)
+        y += 24.0
+
+    add_child(legend)
+
+    # Hover tooltip — follows the pointer, shows the tile under it
+    hover_root = Control.new()
+    hover_root.position = Vector2(-9999.0, -9999.0)
+    hover_root.size = Vector2(196, 30)
+    hover_root.mouse_filter = Control.MOUSE_FILTER_IGNORE
+
+    var hover_bg := ColorRect.new()
+    hover_bg.color = Color(0.04, 0.047, 0.075, 0.9)
+    hover_bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    hover_root.add_child(hover_bg)
+
+    hover_label = Label.new()
+    hover_label.text = ""
+    hover_label.clip_text = true
+    hover_label.add_theme_font_size_override("font_size", 13)
+    hover_label.add_theme_color_override("font_color", Color("#ffffff"))
+    hover_label.position = Vector2(8, 6)
+    hover_label.size = Vector2(180, 18)
+    hover_root.add_child(hover_label)
+
+    hover_root.hide()
+    add_child(hover_root)
+
+func _legend_header(parent: Control, text: String, y: float) -> float:
+    var header := Label.new()
+    header.text = text
+    header.add_theme_font_size_override("font_size", 10)
+    header.add_theme_color_override("font_color", Color("#8b90a0"))
+    header.position = Vector2(16, y)
+    header.size = Vector2(160, 14)
+    parent.add_child(header)
+    return y + 20.0
+
+func _legend_row(parent: Control, type: int, y: float) -> void:
+    var chip := Label.new()
+    chip.text = "■"
+    chip.add_theme_font_size_override("font_size", 13)
+    chip.add_theme_color_override("font_color", LANDSCAPE_COLORS[type])
+    chip.position = Vector2(16, y)
+    chip.size = Vector2(18, 18)
+    parent.add_child(chip)
+    var name_lbl := Label.new()
+    name_lbl.text = LANDSCAPE_NAMES[type]
+    name_lbl.add_theme_font_size_override("font_size", 11)
+    name_lbl.add_theme_color_override("font_color", Color("#cfd3dd"))
+    name_lbl.position = Vector2(40, y + 1)
+    name_lbl.size = Vector2(148, 16)
+    parent.add_child(name_lbl)
 
 func _hud_label(text: String, font_size: int, color: Color, pos: Vector2, size: Vector2) -> Label:
     var label := Label.new()
@@ -205,7 +275,7 @@ func rebuild_map() -> void:
         tiles["%d,%d" % [q, r]] = Landscape.HILL
 
     # Blocked regions
-    _place_blob(Landscape.ROCK, 3, 5)
+    _place_blob(Landscape.MOUNTAIN, 3, 5)
     _place_blob(Landscape.LAKE, 2, 4)
     _place_blob(Landscape.SWAMP, 2, 4)
     _place_sea()
@@ -213,15 +283,15 @@ func rebuild_map() -> void:
     # Rivers on the edge of passable hexes
     var rivers: Array[Vector3i] = _place_rivers(5)
 
-    # Passages over river / rock / swamp
+    # Passages over river / mountain / swamp
     if rivers.size() >= 2:
         tiles["%d,%d" % [rivers[0].x, rivers[0].y]] = Landscape.FORD
         tiles["%d,%d" % [rivers[1].x, rivers[1].y]] = Landscape.BRIDGE
-    var rock_tiles := _collect_type(Landscape.ROCK)
-    if len(rock_tiles) >= 1:
-        tiles["%d,%d" % [rock_tiles[0].x, rock_tiles[0].y]] = Landscape.TUNNEL
-    if len(rock_tiles) >= 2:
-        tiles["%d,%d" % [rock_tiles[1].x, rock_tiles[1].y]] = Landscape.MOUNTAIN_PASS
+    var mountain_tiles := _collect_type(Landscape.MOUNTAIN)
+    if len(mountain_tiles) >= 1:
+        tiles["%d,%d" % [mountain_tiles[0].x, mountain_tiles[0].y]] = Landscape.TUNNEL
+    if len(mountain_tiles) >= 2:
+        tiles["%d,%d" % [mountain_tiles[1].x, mountain_tiles[1].y]] = Landscape.MOUNTAIN_PASS
     var swamp_tiles := _collect_type(Landscape.SWAMP)
     if len(swamp_tiles) >= 1:
         tiles["%d,%d" % [swamp_tiles[0].x, swamp_tiles[0].y]] = Landscape.SWAMP_PATH
@@ -319,10 +389,11 @@ func layout_origin() -> void:
             max_pt = max_pt.max(Vector2(c.x + HEX_SIZE * SQRT3 * 0.5, c.y + HEX_SIZE))
     var grid_w := max_pt.x - min_pt.x
     var grid_h := max_pt.y - min_pt.y
-    # HUD sits at the top; keep the grid in the remaining area
-    var top_margin := 134.0
+    # Top-left HUD at the top and the legend on the right — keep the grid clear of both
+    var top_margin := 112.0
+    var avail_w := visible_size.x - LEGEND_WIDTH - 16.0
     origin = Vector2(
-        (visible_size.x - grid_w) * 0.5 - min_pt.x,
+        12.0 + (avail_w - 12.0 - grid_w) * 0.5 - min_pt.x,
         top_margin + (visible_size.y - top_margin - grid_h) * 0.5 - min_pt.y
     )
 
@@ -338,6 +409,16 @@ func is_passable_tile(cube: Vector3i) -> bool:
 
 func tile_key(cube: Vector3i) -> String:
     return "%d,%d" % [cube.x, cube.y]
+
+func tile_at_local_pos(local_pos: Vector2) -> Vector3i:
+    # Returns the cube under a canvas-local position, or (-1,-1,1) if none.
+    var cube := HexMath.pixel_to_cube(local_pos, HEX_SIZE, origin)
+    if not is_valid_tile(cube):
+        return Vector3i(-1, -1, 1)
+    var center := HexMath.cube_to_pixel(cube, HEX_SIZE, origin)
+    if local_pos.distance_to(center) > HEX_SIZE:
+        return Vector3i(-1, -1, 1)
+    return cube
 
 func neighbors_of(cube: Vector3i) -> Array[Vector3i]:
     var result: Array[Vector3i] = []
@@ -492,7 +573,31 @@ func flash_invalid() -> void:
     _update_hud()
     queue_redraw()
 
+func _update_hover() -> void:
+    if hover_root == null:
+        return
+    var local_pos := get_canvas_transform().affine_inverse() * get_global_mouse_position()
+    var cube := tile_at_local_pos(local_pos)
+    if cube.x < 0:
+        hover_root.hide()
+        return
+    var t: int = tiles.get(tile_key(cube), -1)
+    if t < 0:
+        hover_root.hide()
+        return
+    var passable := is_passable(t)
+    hover_label.text = "%s · %s" % [LANDSCAPE_NAMES[t], "passable" if passable else "blocked"]
+    var label_w: float = 24.0 + float(LANDSCAPE_NAMES[t].length()) * 7.5
+    if label_w > 168.0:
+        label_w = 168.0
+    hover_root.size = Vector2(label_w, 30)
+    hover_root.position = local_pos + Vector2(18, -34)
+    hover_root.show()
+
 func _unhandled_input(event: InputEvent) -> void:
+    if event is InputEventMouseMotion:
+        _update_hover()
+        return
     if event is InputEventKey and event.pressed and not event.echo:
         var key: int = event.keycode
         if key == KEY_R:
@@ -519,8 +624,8 @@ func _unhandled_input(event: InputEvent) -> void:
         if is_moving:
             return
         var local_pos := get_canvas_transform().affine_inverse() * get_global_mouse_position()
-        var cube := HexMath.pixel_to_cube(local_pos, HEX_SIZE, origin)
-        if not is_valid_tile(cube):
+        var cube := tile_at_local_pos(local_pos)
+        if cube.x < 0:
             has_last_target = false
             path_preview = []
             queue_redraw()

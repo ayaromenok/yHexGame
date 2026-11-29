@@ -34,7 +34,7 @@ func _run(main: Main) -> void:
     check(all_valid, "all tiles are in range with valid type")
 
     print("== landscape classification ==")
-    # Landscape enum order: FLAT HILL ROCK LAKE SEA SWAMP RIVER FORD BRIDGE TUNNEL MOUNTAIN_PASS SWAMP_PATH
+    # Landscape enum order: FLAT HILL MOUNTAIN LAKE SEA SWAMP RIVER FORD BRIDGE TUNNEL MOUNTAIN_PASS SWAMP_PATH
     var pass_expected := [true, true, false, false, false, false, false, true, true, true, true, true]
     var classification_ok := true
     for i in range(12):
@@ -77,6 +77,13 @@ func _run(main: Main) -> void:
     check(main.is_passable_tile(Vector3i(4, 2, -6)), "avatar home (4,2) is passable")
     check(main.is_passable_tile(Vector3i(5, 2, -7)), "(5,2) is passable")
     check(main.is_passable_tile(Vector3i(19, 9, -28)), "(19,9) is passable")
+
+    print("== hover tile resolution ==")
+    var hover_cube := HexMath.cube_to_pixel(Vector3i(7, 3, -10), 42.0, main.origin)
+    var hovered := main.tile_at_local_pos(hover_cube)
+    check(hovered == Vector3i(7, 3, -10), "hover point resolves to tile (7,3), got (%d,%d,%d)" % [hovered.x, hovered.y, hovered.z])
+    var far_cube := main.tile_at_local_pos(Vector2(-400.0, -400.0))
+    check(far_cube == Vector3i(-1, -1, 1), "far-off point resolves to no tile")
 
     print("== cube math ==")
     var cube := HexMath.make_cube(2, 3)
