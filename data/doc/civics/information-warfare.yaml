@@ -1,0 +1,14 @@
+name: Information Warfare
+slug: information-warfare
+era: Future Era
+culture_cost: 3200 or 3300
+inspiration: None
+policy_cards:
+- name: Integrated Attack Logistics
+  type: wildcard
+- name: Rabblerousing
+  type: wildcard
+leads_to_text: Other Future Era Civics
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/information-warfare.png

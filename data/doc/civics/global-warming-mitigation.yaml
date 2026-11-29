@@ -1,0 +1,10 @@
+name: Global Warming Mitigation
+slug: global-warming-mitigation
+era: Future Era
+culture_cost: 3200 or 3300
+inspiration: None
+other_unlocks: Carbon Recapture +3 Envoys +1 Diplomatic Victory point.
+leads_to_text: Other Future Era Civics
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/global-warming-mitigation.png

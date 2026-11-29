@@ -1,0 +1,24 @@
+name: Foreign Trade
+slug: foreign-trade
+era: Ancient Era
+culture_cost: 40
+inspiration: Discover a second Continent.
+policy_cards:
+- name: Caravansaries
+  type: economic
+- name: Maritime Industries
+  type: military
+units_governments:
+- Qhapaq Ñan
+- Trader
+units_governments_text: Qhapaq Ñan Trader
+other_unlocks: +1 Trade Route capacity. Diplomatic agreements Joint War and Join Ongoing
+  War
+leads_to:
+- Early Empire
+- Mysticism
+requires:
+- Code of Laws
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/foreign-trade.png

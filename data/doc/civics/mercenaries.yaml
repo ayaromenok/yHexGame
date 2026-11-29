@@ -1,0 +1,27 @@
+name: Mercenaries
+slug: mercenaries
+era: Medieval Era
+culture_cost:
+  vanilla: 290
+  gathering_storm: 340
+inspiration: Have 8 land combat units in your military.
+policy_cards:
+- name: Professional Army
+  type: military
+- name: Sack
+  type: military
+  note: Vanilla only
+- name: Trade Confederation
+  type: economic
+units_governments:
+- Jong
+units_governments_text: Jong
+other_unlocks: +1 Envoy
+leads_to:
+- Exploration
+requires:
+- Military Training
+- Feudalism
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/mercenaries.png

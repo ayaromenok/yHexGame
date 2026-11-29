@@ -1,0 +1,27 @@
+name: Mercantilism
+slug: mercantilism
+era: Renaissance Era
+culture_cost:
+  vanilla: 655
+  gathering_storm: 720
+inspiration: Earn a Great Merchant.
+policy_cards:
+- name: Logistics
+  type: military
+- name: Triangular Trade
+  type: economic
+units_governments:
+- Winged Hussar
+- Privateer
+- Sea Dog
+- Hacienda
+units_governments_text: Winged Hussar Privateer Sea Dog Hacienda
+other_unlocks: +1 Food and +1 Production on Camps
+leads_to:
+- Colonialism
+- Civil Engineering
+requires:
+- Humanism
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/mercantilism.png

@@ -1,0 +1,21 @@
+name: Capitalism
+slug: capitalism
+era: Modern Era
+culture_cost:
+  vanilla: 1560
+  gathering_storm: 1580
+inspiration: Build 3 (GS 2) Stock Exchanges.
+policy_cards:
+- name: Market Economy
+  type: economic
+- name: Laissez-Faire
+  type: wildcard
+units_governments:
+- Shopping Mall
+units_governments_text: Shopping Mall
+other_unlocks: +3 Envoys
+requires:
+- Mass Media
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/capitalism.png

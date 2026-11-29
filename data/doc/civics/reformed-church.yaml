@@ -1,0 +1,25 @@
+name: Reformed Church
+slug: reformed-church
+era: Renaissance Era
+culture_cost:
+  vanilla: 400
+  gathering_storm: 440
+inspiration: Have 6 cities following your Religion.
+policy_cards:
+- name: Wars of Religion
+  type: military
+- name: Religious Orders
+  type: economic
+- name: Simultaneum
+  type: economic
+units_governments:
+- St. Basil's Cathedral
+- Golf Course
+- Theocracy
+units_governments_text: St. Basil's Cathedral Golf Course Theocracy
+requires:
+- Guilds
+- Divine Right
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/reformed-church.png

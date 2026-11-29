@@ -1,0 +1,14 @@
+name: Near Future Governance
+slug: near-future-governance
+era: Information Era
+culture_cost: 3100
+inspiration: Adopt a Government with 8 inherent policy slots
+other_unlocks: +3 Envoys +1 Governor title.
+leads_to_text: Future Era Civics. The progression of these last Civics is randomized
+  every playthrough
+requires:
+- Environmentalism
+- Globalization
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/near-future-governance.png

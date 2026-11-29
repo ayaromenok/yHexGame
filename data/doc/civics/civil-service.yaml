@@ -1,0 +1,28 @@
+name: Civil Service
+slug: civil-service
+era: Medieval Era
+culture_cost:
+  vanilla: 275
+  gathering_storm: 300
+inspiration: Grow a city to 10 Citizen Population.
+policy_cards:
+- name: Retainers
+  type: military
+- name: Meritocracy
+  type: economic
+  note: Vanilla only
+- name: Civil Prestige
+  type: economic
+units_governments:
+- Meenakshi Temple
+units_governments_text: Meenakshi Temple
+other_unlocks: Allows Alliances. R&F +1 Production and +1 Housing to Mekewaps.
+leads_to:
+- Divine Right
+- Guilds
+requires:
+- Defensive Tactics
+- Recorded History
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/civil-service.png

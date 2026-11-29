@@ -1,0 +1,23 @@
+name: Drama and Poetry
+slug: drama-and-poetry
+era: Classical Era
+culture_cost: 110
+inspiration: Build a Wonder.
+policy_cards:
+- name: Literary Tradition
+  type: wildcard
+units_governments:
+- Theater Square
+- Acropolis
+- Amphitheater
+- Marae
+- Rock-Hewn Church
+units_governments_text: Theater Square Acropolis Amphitheater Marae Rock-Hewn Church
+leads_to:
+- Recorded History
+- Theology
+requires:
+- Early Empire
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/drama-and-poetry.png

@@ -1,0 +1,24 @@
+name: Military Training
+slug: military-training
+era: Classical Era
+culture_cost: 120
+inspiration: Build an Encampment.
+policy_cards:
+- name: Raid
+  type: military
+- name: Veterancy
+  type: military
+- name: Equestrian Orders
+  type: military
+units_governments:
+- Statue of Zeus
+units_governments_text: Statue of Zeus
+other_unlocks: +1 Envoy
+leads_to:
+- Mercenaries
+requires:
+- Military Tradition
+- Games and Recreation
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/military-training.png

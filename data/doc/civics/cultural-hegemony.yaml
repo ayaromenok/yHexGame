@@ -1,0 +1,14 @@
+name: Cultural Hegemony
+slug: cultural-hegemony
+era: Future Era
+culture_cost: 3200 or 3300
+inspiration: None
+policy_cards:
+- name: Hallyu
+  type: wildcard
+- name: Non-State Actors
+  type: wildcard
+leads_to_text: Other Future Era Civics
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/cultural-hegemony.png

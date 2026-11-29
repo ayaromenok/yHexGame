@@ -1,0 +1,20 @@
+name: Scorched Earth
+slug: scorched-earth
+era: Industrial Era
+culture_cost:
+  vanilla: 1060
+  gathering_storm: 1210
+inspiration: Build 2 Field Cannons.
+policy_cards:
+- name: Total War
+  type: military
+- name: Expropriation
+  type: economic
+- name: Military Organization
+  type: wildcard
+other_unlocks: +2 Envoys
+requires:
+- Nationalism
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/scorched-earth.png

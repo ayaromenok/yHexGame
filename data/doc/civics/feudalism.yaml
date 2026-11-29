@@ -1,0 +1,26 @@
+name: Feudalism
+slug: feudalism
+era: Medieval Era
+culture_cost:
+  vanilla: 275
+  gathering_storm: 300
+inspiration: Build 6 Farms.
+policy_cards:
+- name: Feudal Contract
+  type: military
+- name: Serfdom
+  type: economic
+units_governments:
+- Samurai
+units_governments_text: Samurai
+other_unlocks: Farms gain +1 Food per 2 adjacent farms +1 Faith to Stepwells. GS +1
+  Food on Plantations.
+leads_to:
+- Mercenaries
+- Medieval Faires
+- Guilds
+requires:
+- Defensive Tactics
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/feudalism.png

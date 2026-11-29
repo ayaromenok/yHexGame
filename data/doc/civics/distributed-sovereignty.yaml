@@ -1,0 +1,16 @@
+name: Distributed Sovereignty
+slug: distributed-sovereignty
+era: Information Era
+culture_cost: 3000
+inspiration: Own a Rock Band.
+units_governments:
+- Digital Democracy
+units_governments_text: Digital Democracy
+leads_to_text: Future Era Civics. The progression of these last Civics is randomized
+  every playthrough
+requires:
+- Globalization
+- Social Media
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/distributed-sovereignty.png

@@ -1,0 +1,21 @@
+name: Civil Engineering
+slug: civil-engineering
+era: Industrial Era
+culture_cost:
+  vanilla: 920
+  gathering_storm: 1010
+inspiration: Build 7 different specialty Districts.
+policy_cards:
+- name: Public Works
+  type: economic
+- name: Skyscrapers
+  type: economic
+other_unlocks: Can build Farms on Grassland Hills (also Plains and Tundra Hills for
+  Canada). +1 Governor title. +1 Production to Kampungs. R&F +4 Gold to Polders.
+leads_to:
+- Urbanization
+requires:
+- Mercantilism
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/civil-engineering.png

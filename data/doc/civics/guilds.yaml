@@ -1,0 +1,31 @@
+name: Guilds
+slug: guilds
+era: Medieval Era
+culture_cost:
+  vanilla: 385
+  gathering_storm: 420
+inspiration: Build 2 Markets.
+policy_cards:
+- name: Craftsmen
+  type: military
+- name: Town Charters
+  type: economic
+- name: Traveling Merchants
+  type: wildcard
+units_governments:
+- Chichen Itza
+- Mbanza
+- Outback Station
+- Polder
+units_governments_text: Chichen Itza Mbanza Outback Station Polder
+other_unlocks: +1 Governor title.
+leads_to:
+- Humanism
+- Diplomatic Service
+- Reformed Church
+requires:
+- Feudalism
+- Civil Service
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/guilds.png

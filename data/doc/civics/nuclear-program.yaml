@@ -1,0 +1,16 @@
+name: Nuclear Program
+slug: nuclear-program
+era: Modern Era
+culture_cost: 1715
+inspiration: Build a Research Lab.
+policy_cards:
+- name: Nuclear Espionage
+  type: diplomatic
+- name: Nobel Prize
+  type: wildcard
+other_unlocks: +3 Envoys
+requires:
+- Ideology
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/nuclear-program.png

@@ -1,0 +1,23 @@
+name: Exploration
+slug: exploration
+era: Renaissance Era
+culture_cost:
+  vanilla: 400
+  gathering_storm: 440
+inspiration: Build 2 Caravels.
+policy_cards:
+- name: Press Gangs
+  type: military
+- name: Native Conquest
+  type: military
+- name: Colonial Offices
+  type: economic
+units_governments:
+- Merchant Republic
+units_governments_text: Merchant Republic
+requires:
+- Mercenaries
+- Medieval Faires
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/exploration.png

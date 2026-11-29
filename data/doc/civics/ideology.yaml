@@ -1,0 +1,40 @@
+name: Ideology
+slug: ideology
+era: Modern Era
+culture_cost:
+  vanilla: 660
+  gathering_storm: 1640
+inspiration: None
+policy_cards:
+- name: Police State
+  type: military
+  note: Vanilla/R&F
+- name: Economic Union
+  type: economic
+  note: GS
+- name: Five-Year Plan
+  type: economic
+  note: GS
+- name: Gunboat Diplomacy
+  type: diplomatic
+  note: GS
+- name: Lightning Warfare
+  type: military
+  note: GS
+units_governments:
+- Spy
+units_governments_text: +1 Spy capacity
+other_unlocks: 'Casus Belli: War of Territorial Expansion'
+leads_to:
+- Nuclear Program
+- Cold War
+- Professional Sports
+- Suffrage
+- Totalitarianism
+- Class Struggle
+requires:
+- Mass Media
+- Mobilization
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/ideology.png

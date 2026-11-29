@@ -1,0 +1,24 @@
+name: Diplomatic Service
+slug: diplomatic-service
+era: Renaissance Era
+culture_cost:
+  vanilla: 540
+  gathering_storm: 600
+inspiration: Have an alliance with another civilization.
+policy_cards:
+- name: Machiavellianism
+  type: diplomatic
+- name: Wisselbanken
+  type: diplomatic
+units_governments:
+- Spy
+units_governments_text: +1 Spy capacity
+other_unlocks: 'Resident Embassies Casus Belli: Holy War, Liberation, Reconquest,
+  Protectorate +1 Culture to Pairidaezas.'
+leads_to:
+- The Enlightenment
+requires:
+- Guilds
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/diplomatic-service.png

@@ -1,0 +1,26 @@
+name: Nationalism
+slug: nationalism
+era: Industrial Era
+culture_cost:
+  vanilla: 920
+  gathering_storm: 1010
+inspiration: Declare war using a Casus Belli.
+policy_cards:
+- name: Grande Armée
+  type: military
+- name: National Identity
+  type: military
+units_governments:
+- Minas Geraes
+- Open-Air Museum
+- Spy
+units_governments_text: Minas Geraes Open-Air Museum +1 Spy capacity
+other_unlocks: 'Allows Corps and Fleets. Casus Belli: Colonial War +1 Governor title.'
+leads_to:
+- Urbanization
+- Scorched Earth
+requires:
+- The Enlightenment
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/nationalism.png

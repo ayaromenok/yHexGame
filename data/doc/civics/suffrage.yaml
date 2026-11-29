@@ -1,0 +1,24 @@
+name: Suffrage
+slug: suffrage
+era: Modern Era
+culture_cost:
+  vanilla: 1715
+  gathering_storm: 1640
+inspiration: Build 4 Sewers.
+policy_cards:
+- name: Economic Union
+  type: economic
+  note: GS
+- name: New Deal
+  type: economic
+- name: Arsenal of Democracy
+  type: diplomatic
+  note: Vanilla/R&F
+units_governments:
+- Democracy
+units_governments_text: Democracy
+requires:
+- Ideology
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/suffrage.png

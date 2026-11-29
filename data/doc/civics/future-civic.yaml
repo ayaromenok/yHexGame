@@ -1,0 +1,22 @@
+name: Future Civic
+slug: future-civic
+era: Future Era
+culture_cost: 3500
+inspiration: None
+other_unlocks: Score Victory points. +1 Governor title. +50 Diplomatic Favor
+leads_to_text: This civic can be researched indefinitely. It provides the effects
+  every time it is finished
+requires:
+- Globalization
+- Social Media
+gathering_storm: true
+rise_and_fall: false
+notes:
+- Also listed under the Information Era (3200 Culture, no Gathering Storm); with Gathering
+  Storm it appears in the Future Era.
+- 'Information Era listing (pre-GS): 3200 Culture, None, ''Score Victory points. +1
+  Governor title.''.'
+- With Gathering Storm it is led to by the other Future Era civics; that structure
+  varies per playthrough. The only deterministic pre-GS parents are Globalization
+  and Social Media.
+icon: ./icons/future-civic.png

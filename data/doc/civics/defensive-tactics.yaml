@@ -1,0 +1,24 @@
+name: Defensive Tactics
+slug: defensive-tactics
+era: Classical Era
+culture_cost: 175
+inspiration: Be the target of a Declaration of War.
+policy_cards:
+- name: Bastions
+  type: military
+- name: Limes
+  type: military
+units_governments:
+- Mausoleum at Halicarnassus
+units_governments_text: Mausoleum at Halicarnassus
+other_unlocks: +1 Governor title.
+leads_to:
+- Civil Service
+- Naval Tradition
+- Feudalism
+requires:
+- Games and Recreation
+- Political Philosophy
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/defensive-tactics.png

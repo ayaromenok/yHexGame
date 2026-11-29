@@ -1,0 +1,28 @@
+name: Humanism
+slug: humanism
+era: Renaissance Era
+culture_cost:
+  vanilla: 540
+  gathering_storm: 600
+inspiration: Earn a Great Artist.
+policy_cards:
+- name: Frescoes
+  type: wildcard
+- name: Invention
+  type: wildcard
+units_governments:
+- Taj Mahal
+- Archaeological Museum
+- Art Museum
+- Chateau
+units_governments_text: Taj Mahal Archaeological Museum Art Museum Chateau
+other_unlocks: (Vanilla and R&F only) +1 Culture to Colossal Heads
+leads_to:
+- Mercantilism
+- The Enlightenment
+requires:
+- Medieval Faires
+- Guilds
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/humanism.png

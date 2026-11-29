@@ -1,0 +1,26 @@
+name: Natural History
+slug: natural-history
+era: Industrial Era
+culture_cost:
+  vanilla: 870
+  gathering_storm: 1050
+inspiration: Build an Archaeological Museum.
+units_governments:
+- Archaeologist
+- Hermitage
+- Zoo
+- Thermal Bath
+- Ferris Wheel
+- Aquarium
+- Water Park
+- Copacabana
+units_governments_text: Archaeologist Hermitage Zoo Thermal Bath Ferris Wheel Aquarium
+  Water Park Copacabana
+other_unlocks: Reveals Antiquity Sites. +2 Envoys +1 Culture to Sphinx and Ziggurats.
+leads_to:
+- Conservation
+requires:
+- Colonialism
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/natural-history.png

@@ -1,0 +1,18 @@
+name: Space Race
+slug: space-race
+era: Atomic Era
+culture_cost: 2415
+inspiration: Build a Spaceport district.
+policy_cards:
+- name: Integrated Space Cell
+  type: military
+- name: Satellite Broadcasts
+  type: economic
+leads_to:
+- Globalization
+- Social Media
+requires:
+- Cold War
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/space-race.png

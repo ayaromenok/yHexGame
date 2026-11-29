@@ -1,0 +1,22 @@
+name: State Workforce
+slug: state-workforce
+era: Ancient Era
+culture_cost: 70
+inspiration: Build any district.
+policy_cards:
+- name: Corvée
+  type: economic
+- name: Conscription
+  type: military
+units_governments:
+- Government Plaza
+units_governments_text: Government Plaza
+other_unlocks: +1 Governor title.
+leads_to:
+- Political Philosophy
+- Games and Recreation
+requires:
+- Craftsmanship
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/state-workforce.png

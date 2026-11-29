@@ -1,0 +1,26 @@
+name: Divine Right
+slug: divine-right
+era: Medieval Era
+culture_cost:
+  vanilla: 290
+  gathering_storm: 340
+inspiration: Build 2 Temples.
+policy_cards:
+- name: Chivalry
+  type: military
+- name: Gothic Architecture
+  type: economic
+units_governments:
+- Mont St. Michel
+- Kotoku-in
+- Monarchy
+- Tagma
+units_governments_text: Mont St. Michel Kotoku-in Monarchy Tagma
+leads_to:
+- Reformed Church
+requires:
+- Theology
+- Civil Service
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/divine-right.png

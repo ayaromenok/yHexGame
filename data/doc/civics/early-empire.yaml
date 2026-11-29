@@ -1,0 +1,25 @@
+name: Early Empire
+slug: early-empire
+era: Ancient Era
+culture_cost: 70
+inspiration: Grow your civilization to at least 6 CitizenPopulation.
+policy_cards:
+- name: Colonization
+  type: economic
+- name: Land Surveyors
+  type: economic
+- name: Limitanei
+  type: military
+units_governments:
+- Pairidaeza
+units_governments_text: Pairidaeza
+other_unlocks: 'Closes the borders and allows granting of Open Borders. Casus Belli:
+  War of Retribution +1 Governor title.'
+leads_to:
+- Political Philosophy
+- Drama and Poetry
+requires:
+- Foreign Trade
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/early-empire.png

@@ -1,0 +1,22 @@
+name: Recorded History
+slug: recorded-history
+era: Classical Era
+culture_cost: 175
+inspiration: Build 2 Campus Districts.
+policy_cards:
+- name: Natural Philosophy
+  type: economic
+- name: Praetorium
+  type: diplomatic
+units_governments:
+- Great Library
+units_governments_text: Great Library
+other_unlocks: +1 Governor title.
+leads_to:
+- Civil Service
+requires:
+- Political Philosophy
+- Drama and Poetry
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/recorded-history.png

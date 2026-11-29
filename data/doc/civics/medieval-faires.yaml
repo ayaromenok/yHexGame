@@ -1,0 +1,27 @@
+name: Medieval Faires
+slug: medieval-faires
+era: Medieval Era
+culture_cost:
+  vanilla: 385
+  gathering_storm: 420
+inspiration: Maintain 4 Trade Routes.
+policy_cards:
+- name: Aesthetics
+  type: economic
+- name: Medina Quarter
+  type: economic
+- name: Merchant Confederation
+  type: diplomatic
+units_governments:
+- Angkor Wat
+- Barbary Corsair
+units_governments_text: Angkor Wat Barbary Corsair
+other_unlocks: +1 Governor title.
+leads_to:
+- Humanism
+- Exploration
+requires:
+- Feudalism
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/medieval-faires.png

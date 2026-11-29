@@ -1,0 +1,23 @@
+name: Code of Laws
+slug: code-of-laws
+era: Ancient Era
+culture_cost: 20
+inspiration: None
+policy_cards:
+- name: Survey
+  type: military
+- name: Discipline
+  type: military
+- name: God King
+  type: economic
+- name: Urban Planning
+  type: economic
+units_governments:
+- Chiefdom
+units_governments_text: Chiefdom
+leads_to:
+- Craftsmanship
+- Foreign Trade
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/code-of-laws.png

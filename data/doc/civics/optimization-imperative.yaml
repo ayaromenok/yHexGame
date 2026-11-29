@@ -1,0 +1,16 @@
+name: Optimization Imperative
+slug: optimization-imperative
+era: Information Era
+culture_cost: 3000
+inspiration: Research Robotics.
+units_governments:
+- Synthetic Technocracy
+units_governments_text: Synthetic Technocracy
+leads_to_text: Future Era Civics. The progression of these last Civics is randomized
+  every playthrough
+requires:
+- Globalization
+- Social Media
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/optimization-imperative.png

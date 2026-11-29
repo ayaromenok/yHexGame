@@ -1,0 +1,14 @@
+name: Environmentalism
+slug: environmentalism
+era: Information Era
+culture_cost: 2880
+inspiration: Build 2 Solar Farms.
+other_unlocks: +25% Tourism across your empire.
+leads_to:
+- Near Future Governance
+requires:
+- Cultural Heritage
+- Rapid Deployment
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/environmentalism.png

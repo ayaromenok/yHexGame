@@ -1,0 +1,23 @@
+name: Mass Media
+slug: mass-media
+era: Modern Era
+culture_cost:
+  vanilla: 1410
+  gathering_storm: 1540
+inspiration: Research Radio.
+policy_cards:
+- name: Propaganda
+  type: military
+units_governments:
+- Broadway
+- Cristo Redentor
+units_governments_text: Broadway Cristo Redentor
+other_unlocks: +1 Governor title.
+leads_to:
+- Ideology
+- Capitalism
+requires:
+- Urbanization
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/mass-media.png

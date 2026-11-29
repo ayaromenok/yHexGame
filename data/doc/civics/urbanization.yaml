@@ -1,0 +1,25 @@
+name: Urbanization
+slug: urbanization
+era: Industrial Era
+culture_cost:
+  vanilla: 1060
+  gathering_storm: 1210
+inspiration: Grow a city to 15 CitizenPopulation.
+policy_cards:
+- name: Military Research
+  type: military
+- name: Public Transport
+  type: economic
+units_governments:
+- Neighborhood
+units_governments_text: Neighborhood
+leads_to:
+- Conservation
+- Mass Media
+- Mobilization
+requires:
+- Civil Engineering
+- Nationalism
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/urbanization.png

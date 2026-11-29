@@ -1,0 +1,21 @@
+name: Mysticism
+slug: mysticism
+era: Ancient Era
+culture_cost: 50
+inspiration: Found a Pantheon.
+policy_cards:
+- name: Inspiration
+  type: wildcard
+- name: Revelation
+  type: wildcard
+units_governments:
+- Oracle
+units_governments_text: Oracle
+other_unlocks: +1 Envoy
+leads_to:
+- Theology
+requires:
+- Foreign Trade
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/mysticism.png

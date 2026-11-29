@@ -1,0 +1,24 @@
+name: Class Struggle
+slug: class-struggle
+era: Modern Era
+culture_cost:
+  vanilla: 1715
+  gathering_storm: 1640
+inspiration: Build 3 Factories.
+policy_cards:
+- name: Patriotic War
+  type: military
+  note: GS
+- name: Collectivization
+  type: economic
+- name: Five-Year Plan
+  type: economic
+  note: Vanilla/R&F
+units_governments:
+- Communism
+units_governments_text: Communism
+requires:
+- Ideology
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/class-struggle.png

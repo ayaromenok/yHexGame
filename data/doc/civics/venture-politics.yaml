@@ -1,0 +1,16 @@
+name: Venture Politics
+slug: venture-politics
+era: Information Era
+culture_cost: 3000
+inspiration: Build a Uranium Mine.
+units_governments:
+- Corporate Libertarianism
+units_governments_text: Corporate Libertarianism
+leads_to_text: Future Era Civics. The progression of these last Civics is randomized
+  every playthrough
+requires:
+- Globalization
+- Social Media
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/venture-politics.png

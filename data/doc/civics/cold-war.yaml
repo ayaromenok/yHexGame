@@ -1,0 +1,28 @@
+name: Cold War
+slug: cold-war
+era: Atomic Era
+culture_cost: 2185
+inspiration: Research Nuclear Fission.
+policy_cards:
+- name: International Waters
+  type: military
+- name: Second Strike Capability
+  type: military
+- name: Containment
+  type: diplomatic
+- name: Cryptography
+  type: diplomatic
+units_governments:
+- Amundsen-Scott Research Station
+- Spy
+- Rock Band
+units_governments_text: Amundsen-Scott Research Station (R&F) +1 Spy capacity Rock
+  Band
+leads_to:
+- Rapid Deployment
+- Space Race
+requires:
+- Ideology
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/cold-war.png

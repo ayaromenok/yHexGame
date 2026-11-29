@@ -1,0 +1,24 @@
+name: Conservation
+slug: conservation
+era: Modern Era
+culture_cost:
+  vanilla: 1255
+  gathering_storm: 1540
+inspiration: Have a Neighborhood district with a Breathtaking Appeal.
+policy_cards:
+- name: Resource Management
+  type: economic
+units_governments:
+- Naturalist
+- Mountie
+units_governments_text: Naturalist Mountie
+other_unlocks: Builder may plant Woods. Old (not planted) woods gain +1 Appeal. +3
+  Envoys
+leads_to:
+- Cultural Heritage
+requires:
+- Natural History
+- Urbanization
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/conservation.png

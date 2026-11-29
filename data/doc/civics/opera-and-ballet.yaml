@@ -1,0 +1,21 @@
+name: Opera and Ballet
+slug: opera-and-ballet
+era: Industrial Era
+culture_cost:
+  vanilla: 725
+  gathering_storm: 800
+inspiration: Build an Art Museum.
+policy_cards:
+- name: Grand Opera
+  type: economic
+- name: Symphonies
+  type: wildcard
+units_governments:
+- Bolshoi Theatre
+units_governments_text: Bolshoi Theatre
+other_unlocks: +2 Envoys
+requires:
+- The Enlightenment
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/opera-and-ballet.png

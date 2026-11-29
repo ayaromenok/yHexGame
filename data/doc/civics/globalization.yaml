@@ -1,0 +1,31 @@
+name: Globalization
+slug: globalization
+era: Information Era
+culture_cost: 2880
+inspiration: Build 3 (GS 2) Airports.
+policy_cards:
+- name: Strategic Air Force
+  type: military
+- name: International Space Agency
+  type: diplomatic
+- name: Ecommerce
+  type: economic
+other_unlocks: +2 Gold on Plantations +1 Governor title.
+leads_to:
+- Future Civic
+- Near Future Governance
+- Venture Politics
+- Distributed Sovereignty
+- Optimization Imperative
+leads_to_gathering_storm:
+- Future Civic
+- Near Future Governance
+- Venture Politics
+- Distributed Sovereignty
+- Optimization Imperative
+requires:
+- Rapid Deployment
+- Space Race
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/globalization.png

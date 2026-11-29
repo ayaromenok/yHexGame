@@ -1,0 +1,19 @@
+name: Mobilization
+slug: mobilization
+era: Modern Era
+culture_cost:
+  vanilla: 1410
+  gathering_storm: 1540
+inspiration: Have 3 Corps in your military.
+policy_cards:
+- name: Levée en Masse
+  type: military
+other_unlocks: 'Defensive Pacts Allows Armies and Armadas. Casus Belli: War of Territorial
+  Expansion +1 Governor title.'
+leads_to:
+- Ideology
+requires:
+- Urbanization
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/mobilization.png

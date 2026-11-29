@@ -1,0 +1,24 @@
+name: Theology
+slug: theology
+era: Classical Era
+culture_cost: 120
+inspiration: Found a Religion.
+policy_cards:
+- name: Scripture
+  type: economic
+units_governments:
+- Mahabodhi Temple
+- Temple
+- Prasat
+- Stave Church
+- Madrasa
+units_governments_text: Mahabodhi Temple Temple Prasat Stave Church Madrasa
+other_unlocks: +1 Envoy
+leads_to:
+- Divine Right
+requires:
+- Mysticism
+- Drama and Poetry
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/theology.png

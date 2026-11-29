@@ -1,0 +1,26 @@
+name: Totalitarianism
+slug: totalitarianism
+era: Modern Era
+culture_cost:
+  vanilla: 1715
+  gathering_storm: 1640
+inspiration: Build 3 Military Academies.
+policy_cards:
+- name: Lightning Warfare
+  type: military
+  note: Vanilla/R&F
+- name: Martial Law
+  type: military
+- name: Third Alternative
+  type: economic
+- name: Gunboat Diplomacy
+  type: diplomatic
+  note: Vanilla/R&F
+units_governments:
+- Fascism
+units_governments_text: Fascism
+requires:
+- Ideology
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/totalitarianism.png

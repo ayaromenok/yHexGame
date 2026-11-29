@@ -1,0 +1,18 @@
+name: Military Tradition
+slug: military-tradition
+era: Ancient Era
+culture_cost: 50
+inspiration: Clear a Barbarian Encampment.
+policy_cards:
+- name: Maneuver
+  type: military
+- name: Strategos
+  type: wildcard
+other_unlocks: Grants Flanking and Support combat bonuses to all combat units.
+leads_to:
+- Military Training
+requires:
+- Craftsmanship
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/military-tradition.png

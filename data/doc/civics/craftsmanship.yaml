@@ -1,0 +1,22 @@
+name: Craftsmanship
+slug: craftsmanship
+era: Ancient Era
+culture_cost: 40
+inspiration: Improve 3 Tiles.
+policy_cards:
+- name: Ilkum
+  type: economic
+- name: Agoge
+  type: military
+units_governments:
+- Chemamull
+- Sphinx
+units_governments_text: Chemamull Sphinx
+leads_to:
+- Military Tradition
+- State Workforce
+requires:
+- Code of Laws
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/craftsmanship.png

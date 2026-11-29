@@ -1,0 +1,23 @@
+name: Professional Sports
+slug: professional-sports
+era: Atomic Era
+culture_cost: 2185
+inspiration: Build 4 (GS 2) Entertainment Complex Districts.
+policy_cards:
+- name: Sports Media
+  type: economic
+units_governments:
+- Estádio do Maracanã
+- Stadium
+- Aquatics Center
+- Ski Resort
+units_governments_text: Estádio do Maracanã Stadium Aquatics Center Ski Resort
+other_unlocks: 1 Food to Stepwells. GS+2 Food and +2 Production to the Ice Hockey
+  Rink improvement.
+leads_to:
+- Social Media
+requires:
+- Ideology
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/professional-sports.png

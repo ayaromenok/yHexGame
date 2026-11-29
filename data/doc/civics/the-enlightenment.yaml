@@ -1,0 +1,24 @@
+name: The Enlightenment
+slug: the-enlightenment
+era: Renaissance Era
+culture_cost:
+  vanilla: 655
+  gathering_storm: 720
+inspiration: Build 3 Great People.
+policy_cards:
+- name: Free Market
+  type: economic
+- name: Liberalism
+  type: economic
+- name: Rationalism
+  type: economic
+other_unlocks: Religious Tourism effects halved
+leads_to:
+- Nationalism
+- Opera and Ballet
+requires:
+- Humanism
+- Diplomatic Service
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/the-enlightenment.png

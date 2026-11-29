@@ -1,0 +1,18 @@
+name: Naval Tradition
+slug: naval-tradition
+era: Medieval Era
+culture_cost:
+  vanilla: 200
+  gathering_storm: 220
+inspiration: Kill a unit with a Quadrireme.
+policy_cards:
+- name: Naval Infrastructure
+  type: economic
+- name: Navigation
+  type: wildcard
+other_unlocks: +1 Envoy
+requires:
+- Defensive Tactics
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/naval-tradition.png

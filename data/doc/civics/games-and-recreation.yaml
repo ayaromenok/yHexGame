@@ -1,0 +1,25 @@
+name: Games and Recreation
+slug: games-and-recreation
+era: Classical Era
+culture_cost: 110
+inspiration: Research the Construction technology.
+policy_cards:
+- name: Insulae
+  type: economic
+units_governments:
+- Colosseum
+- Entertainment Complex
+- Street Carnival
+- Hippodrome
+- Arena
+- Tlachtli
+units_governments_text: Colosseum Entertainment Complex Street Carnival Hippodrome
+  Arena Tlachtli
+leads_to:
+- Military Training
+- Defensive Tactics
+requires:
+- State Workforce
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/games-and-recreation.png

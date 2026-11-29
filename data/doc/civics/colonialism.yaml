@@ -1,0 +1,23 @@
+name: Colonialism
+slug: colonialism
+era: Industrial Era
+culture_cost:
+  vanilla: 725
+  gathering_storm: 800
+inspiration: Research the Astronomy technology.
+policy_cards:
+- name: Colonial Taxes
+  type: economic
+- name: Raj
+  type: diplomatic
+units_governments:
+- Ice Hockey Rink
+units_governments_text: Ice Hockey Rink
+other_unlocks: +2 Envoys GS +1 Production to Fishing Boats.
+leads_to:
+- Natural History
+requires:
+- Mercantilism
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/colonialism.png

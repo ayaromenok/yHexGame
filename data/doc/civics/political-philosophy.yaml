@@ -1,0 +1,25 @@
+name: Political Philosophy
+slug: political-philosophy
+era: Classical Era
+culture_cost: 110
+inspiration: Meet 3 City-States
+policy_cards:
+- name: Charismatic Leader
+  type: diplomatic
+- name: Diplomatic League
+  type: diplomatic
+units_governments:
+- Apadana
+- Autocracy
+- Classical Republic
+- Oligarchy
+units_governments_text: Apadana Autocracy Classical Republic Oligarchy
+leads_to:
+- Recorded History
+- Defensive Tactics
+requires:
+- State Workforce
+- Early Empire
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/political-philosophy.png

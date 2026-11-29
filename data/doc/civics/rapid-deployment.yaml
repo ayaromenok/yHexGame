@@ -1,0 +1,26 @@
+name: Rapid Deployment
+slug: rapid-deployment
+era: Atomic Era
+culture_cost: 2415
+inspiration: Build an Aerodrome or Airstrip on a foreign continent.
+policy_cards:
+- name: Military First
+  type: military
+- name: After Action Reports
+  type: military
+units_governments:
+- Amundsen-Scott Research Station
+units_gathering_storm:
+- Amundsen-Scott Research Station
+units_governments_text: Amundsen-Scott Research Station (GS)
+other_unlocks: Allows transport of land units using Airports.
+leads_to:
+- Globalization
+- Environmentalism
+leads_to_gathering_storm:
+- Environmentalism
+requires:
+- Cold War
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/rapid-deployment.png

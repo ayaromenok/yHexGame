@@ -1,0 +1,21 @@
+name: Cultural Heritage
+slug: cultural-heritage
+era: Atomic Era
+culture_cost: 1955
+inspiration: Have a Themed Museum.
+policy_cards:
+- name: Heritage Tourism
+  type: economic
+units_governments:
+- Sydney Opera House
+units_governments_text: Sydney Opera House
+other_unlocks: Reveals Shipwrecks. +3 Envoys +2 Science to Missions.
+leads_to:
+- Environmentalism
+leads_to_gathering_storm:
+- Environmentalism
+requires:
+- Conservation
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/cultural-heritage.png

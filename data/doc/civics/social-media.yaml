@@ -1,0 +1,29 @@
+name: Social Media
+slug: social-media
+era: Information Era
+culture_cost: 2880
+inspiration: Research Telecommunications.
+policy_cards:
+- name: Online Communities
+  type: economic
+- name: Collective Activism
+  type: diplomatic
+- name: Communications Office
+  type: diplomatic
+other_unlocks: +1 Governor title.
+leads_to:
+- Future Civic
+- Venture Politics
+- Distributed Sovereignty
+- Optimization Imperative
+leads_to_gathering_storm:
+- Future Civic
+- Venture Politics
+- Distributed Sovereignty
+- Optimization Imperative
+requires:
+- Professional Sports
+- Space Race
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/social-media.png
