@@ -1,0 +1,35 @@
+name: Holy Site
+slug: holy-site
+buildings:
+- Shrine
+- Temple
+- Stave Church
+- Prasat
+- Worship Buildings
+unique_buildings:
+- name: Lavra
+  country: Russian
+- name: Stave Church
+  country: Norwegian
+- name: Prasat
+  country: Khmer
+  expansion_pack: Khmer and Indonesia Civilization & Scenario Pack
+effects:
+- Faith-oriented district. Provides Prophet points.
+- +2 Faith from each adjacent natural wonder.
+- +1 Faith from each adjacent Mountains tile
+- GS +1 Faith for each adjacent Pamukkale tile.
+- +1 Faith from every 2 adjacent Woods and district tiles.
+- Allows religious units to be purchased with Faith.
+unlocked_by:
+  name: Astrology
+  kind: tech
+  era: Ancient Era
+  science_cost: 50
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Astrology
+plunder: Faith
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/holy-site.png

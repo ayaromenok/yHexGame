@@ -1,0 +1,6 @@
+name: Walled Quarter
+slug: walled-quarter
+scenario: The Black Death
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/walled-quarter.png

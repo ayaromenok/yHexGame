@@ -1,0 +1,22 @@
+name: Aqueduct
+slug: aqueduct
+unique_buildings:
+- name: Bath
+  country: Roman
+effects:
+- Housing from water is increased by 2 or set to 6, whichever is higher.
+- 'Must be built adjacent to both the City Center and one of the following: River,
+  Lake, Oasis, or Mountain.'
+- Ignores the normal Citizen Population requirements for district construction.
+unlocked_by:
+  name: Engineering
+  kind: tech
+  era: Classical Era
+  science_cost: 200
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Engineering
+plunder: Gold
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/aqueduct.png

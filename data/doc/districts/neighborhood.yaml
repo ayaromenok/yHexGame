@@ -1,0 +1,30 @@
+name: Neighborhood
+slug: neighborhood
+buildings:
+- Food Market
+- Shopping Mall
+unique_buildings:
+- name: Mbanza
+  country: Kongolese
+effects:
+- 'Gives Housing based on tile''s Appeal:'
+- 'Breathtaking: +6'
+- 'Charming: +5 (The Mbanza provides this much Housing regardless of Appeal.)'
+- 'Average: +4'
+- 'Uninviting: +3'
+- 'Disgusting: +2'
+- Ignores the normal Citizen Population requirements for district construction. Any
+  number of Neighborhood or Mbanza districts may be built in a city.
+unlocked_by:
+  name: Urbanization
+  kind: civic
+  era: Industrial Era
+  culture_cost:
+    vanilla: 1060
+    gathering_storm: 1210
+listed_as_units_governments_by:
+- Urbanization
+plunder: Gold
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/neighborhood.png

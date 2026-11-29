@@ -1,0 +1,35 @@
+name: Theater Square
+slug: theater-square
+buildings:
+- Amphitheater
+- Marae
+- Art Museum
+- Archaeological Museum
+- Broadcast Center
+- Film Studio
+unique_buildings:
+- name: Acropolis
+  country: Greek
+- name: Marae
+  country: Māori
+  gathering_storm: true
+- name: Film Studio
+  country: American
+effects:
+- Culture-oriented district. Provides Writer, Artist, and Musician points.
+- +2 Culture from each adjacent wonder.
+- +1 Culture from every 2 adjacent district tiles.
+- GS +2 Culture from each adjacent Entertainment Complex and Water Park tile.
+- GS +2 Culture from each adjacent Pamukkale tile.
+- Buildings contain Great Work slots.
+unlocked_by:
+  name: Drama and Poetry
+  kind: civic
+  era: Classical Era
+  culture_cost: 110
+listed_as_units_governments_by:
+- Drama and Poetry
+plunder: Culture
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/theater-square.png

@@ -1,0 +1,37 @@
+name: Commercial Hub
+slug: commercial-hub
+buildings:
+- Market
+- Sukiennice
+- Bank
+- Grand Bazaar
+- Stock Exchange
+unique_buildings:
+- name: Suguba
+  country: Malian
+  gathering_storm: true
+- name: Sukiennice
+  country: Polish
+  expansion_pack: Poland Civilization & Scenario Pack
+- name: Grand Bazaar
+  country: Ottoman
+  gathering_storm: true
+effects:
+- Commerce-oriented district. Provides Merchant points.
+- +2 Gold from each adjacent Harbor.
+- +2 Gold from each adjacent River.
+- +1 Gold from every 2 adjacent district tiles.
+- GS +2 Gold from each adjacent Pamukkale tile.
+- +1 Trade Route capacity if the city does not have a Harbor. (Vanilla only)
+unlocked_by:
+  name: Currency
+  kind: tech
+  era: Classical Era
+  science_cost: 120
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Currency
+plunder: Gold
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/commercial-hub.png

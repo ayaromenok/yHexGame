@@ -1,0 +1,39 @@
+name: Industrial Zone
+slug: industrial-zone
+buildings:
+- Workshop
+- Factory
+- Electronics Factory
+- Power Plant
+- Coal Power Plant
+- Oil Power Plant
+- Nuclear Power Plant
+unique_buildings:
+- name: Hansa
+  country: German
+- name: Oppidum
+  country: Gallic
+  expansion_pack: Byzantium & Gaul Pack
+- name: Electronics Factory
+  country: Japanese
+effects:
+- Production-oriented district. Provides Engineer points.
+- +1 Production from each adjacent Quarry.
+- +1 Production from each adjacent Mine (see below for GS).
+- +1 Production from every 2 adjacent district tiles.
+- GS +1 Production from each adjacent strategic resource.
+- GS +1 Production from every 2 adjacent Mine or Lumber Mill.
+- GS +2 Production from every Aqueduct (or Bath), Canal or Dam.
+- Some District buildings' bonuses extend to each city within 6 tiles.
+unlocked_by:
+  name: Apprenticeship
+  kind: tech
+  era: Medieval Era
+  science_cost: 300
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Apprenticeship
+plunder: Science (Oppidum cannot be plundered)
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/industrial-zone.png

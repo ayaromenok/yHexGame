@@ -1,0 +1,19 @@
+name: Preserve
+slug: preserve
+buildings:
+- Grove
+- Sanctuary
+effects:
+- Grants up to 3 Housing based on tile's Appeal.
+- +1 Appeal to adjacent tiles.
+- Initiate a Culture Bomb on adjacent unowned tiles.
+unlocked_by:
+  name: Mysticism
+  kind: civic
+  era: Ancient Era
+  culture_cost: 50
+plunder: Gold
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Vietnam & Kublai Khan Pack
+icon: ./icons/preserve.png

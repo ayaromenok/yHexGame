@@ -1,0 +1,25 @@
+name: Diplomatic Quarter
+slug: diplomatic-quarter
+buildings:
+- Consulate
+- Chancery
+effects:
+- Diplomacy and espionage-oriented District. May only be built once per civilization.
+- +1 Culture (GS +1 Diplomatic Favor) from each Delegation or Embassy from a foreign
+  civilization through diplomacy.
+- +1 Envoy when built next to the City Center.
+- Enemy Spies operate at 2 levels below normal when targeting this district or adjacent
+  districts.
+unlocked_by:
+  name: Mathematics
+  kind: tech
+  era: Classical Era
+  science_cost: 200
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Mathematics
+plunder: Culture
+gathering_storm: false
+rise_and_fall: false
+expansion_pack: Ethiopia Pack
+icon: ./icons/diplomatic-quarter.png

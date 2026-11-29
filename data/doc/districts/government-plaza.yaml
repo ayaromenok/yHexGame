@@ -1,0 +1,35 @@
+name: Government Plaza
+slug: government-plaza
+buildings:
+- Ancestral Hall
+- Audience Chamber
+- Warlord's Throne
+- Foreign Ministry
+- Grand Master's Chapel
+- Intelligence Agency
+- Queen's Bibliotheque
+- National History Museum
+- Royal Society
+- War Department
+unique_buildings:
+- name: Queen's Bibliotheque
+  country: Swedish
+  gathering_storm: true
+effects:
+- Unique district. May only be built once per civilization.
+- +8 Loyalty to this city.
+- +1 adjacency bonus to all adjacent districts.
+- +1 Governor Governor Title.
+- Buildings provide varied powerful gameplay bonuses, but only one building per tier
+  is allowed.
+unlocked_by:
+  name: State Workforce
+  kind: civic
+  era: Ancient Era
+  culture_cost: 70
+listed_as_units_governments_by:
+- State Workforce
+plunder: Culture
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/government-plaza.png

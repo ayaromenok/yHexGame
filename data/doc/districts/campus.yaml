@@ -1,0 +1,40 @@
+name: Campus
+slug: campus
+buildings:
+- Library
+- University
+- Madrasa
+- Navigation School
+- Research Lab
+unique_buildings:
+- name: Observatory
+  country: Mayan
+  expansion_pack: Maya & Gran Colombia Pack
+- name: Seowon
+  country: Korean
+  rise_and_fall: true
+- name: Madrasa
+  country: Arabian
+- name: Navigation School
+  country: Portuguese
+  expansion_pack: Portugal Pack
+effects:
+- Science-oriented district. Provides Scientist points.
+- +1 Science from each adjacent Mountain.
+- +1 Science from every 2 adjacent Rainforest and district tiles.
+- +2 Science from each adjacent Great Barrier Reef tile.
+- R&F +2 Science from each adjacent Reef tile.
+- GS +2 Science from each adjacent Geothermal Fissure tile.
+- GS +2 Science from each adjacent Pamukkale tile.
+unlocked_by:
+  name: Writing
+  kind: tech
+  era: Ancient Era
+  science_cost: 50
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Writing
+plunder: Science
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/campus.png

@@ -1,0 +1,22 @@
+name: Dam
+slug: dam
+buildings:
+- Hydroelectric Dam
+effects:
+- Provides +3 Housing and +1 Amenity from Entertainment.
+- Prevents Flood damage on this River, and reduces yields from Floods by 50%. Also
+  prevents Food loss during Droughts.
+- Only the first Dam to be built on a River will receive benefits from a Dam.
+- Ignores the normal Citizen Population requirements for district construction.
+unlocked_by:
+  name: Buttress
+  kind: tech
+  era: Medieval Era
+  science_cost: 300
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Buttress
+plunder: Health
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/dam.png

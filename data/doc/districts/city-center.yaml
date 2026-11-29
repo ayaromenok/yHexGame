@@ -1,0 +1,34 @@
+name: City Center
+slug: city-center
+buildings:
+- Palace
+- Granary
+- Monument
+- Water Mill
+- Palgum
+- Ancient Walls
+- Medieval Walls
+- Renaissance Walls
+- Tsikhe
+- Sewer
+- Flood Barrier
+unique_buildings:
+- name: Palgum
+  country: Babylonian
+  expansion_pack: Babylon Pack
+- name: Tsikhe
+  country: Georgian
+  rise_and_fall: true
+effects:
+- 5 Housing if adjacent to a River, Lake, or Oasis.
+- Otherwise, 3 Housing if adjacent to a Coast.
+- 2 Housing otherwise.
+- 'Aircraft Capacity: 1'
+- Tile is always worked for free. Yields are at least 2 Food and 1 Production.
+unlocked_by:
+  name: Built automatically upon founding a city
+  kind: note
+plunder: Cannot be plundered
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/city-center.png

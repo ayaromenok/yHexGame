@@ -1,0 +1,23 @@
+name: Canal
+slug: canal
+effects:
+- Allows passage of naval and embarked units between bodies of water or through a
+  City Center.
+- Shortens maritime Trade Routes. Provides additional Gold for each Trade Route that
+  passes through the Canal district.
+- Ignores the normal Citizen Population requirements for district construction. Any
+  number of Canal districts may be built in a city.
+unlocked_by:
+  name: Steam Power
+  kind: tech
+  era: Industrial Era
+  science_cost:
+    vanilla: 970
+    gathering_storm: 1070
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Steam Power
+plunder: Gold
+gathering_storm: true
+rise_and_fall: false
+icon: ./icons/canal.png

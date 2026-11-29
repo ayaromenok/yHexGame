@@ -1,0 +1,27 @@
+name: Water Park
+slug: water-park
+buildings:
+- Ferris Wheel
+- Aquarium
+- Aquatics Center
+unique_buildings:
+- name: Copacabana
+  country: Brazilian
+  rise_and_fall: true
+effects:
+- Amenity-boosting district. Mutually exclusive with Entertainment Complex.
+- +1 Amenity
+- Some district buildings' bonuses extend to each city within 9 tiles.
+unlocked_by:
+  name: Natural History
+  kind: civic
+  era: Industrial Era
+  culture_cost:
+    vanilla: 870
+    gathering_storm: 1050
+listed_as_units_governments_by:
+- Natural History
+plunder: Health
+gathering_storm: false
+rise_and_fall: true
+icon: ./icons/water-park.png

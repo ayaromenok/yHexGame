@@ -1,0 +1,20 @@
+name: Spaceport
+slug: spaceport
+effects:
+- Enables projects leading to the Science Victory.
+- Cannot be built on Hills.
+- Ignores the normal Citizen Population requirements for district construction.
+unlocked_by:
+  name: Rocketry
+  kind: tech
+  era: Atomic Era
+  science_cost:
+    vanilla: 1410
+    gathering_storm: 1480
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Rocketry
+plunder: Science
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/spaceport.png

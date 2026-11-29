@@ -1,0 +1,34 @@
+name: Harbor
+slug: harbor
+buildings:
+- Lighthouse
+- Shipyard
+- Seaport
+unique_buildings:
+- name: Cothon
+  country: Phoenician
+  gathering_storm: true
+- name: Royal Navy Dockyard
+  country: English
+effects:
+- Seafaring district. Provides Admiral points.
+- +1 Gold from each adjacent coastal resource.
+- +1 Gold from every 2 adjacent district tiles.
+- +2 Gold from adjacent City Center.
+- +1 Trade Route capacity if the city does not have a Commercial Hub. (Vanilla only)
+- Must be built on Coast or Lake tile adjacent to land.
+- Naval units appear here when produced or purchased. Landlocked cities with this
+  district may produce and purchase naval units.
+- Removes the Movement penalty for embarking and disembarking to and from this tile.
+unlocked_by:
+  name: Celestial Navigation
+  kind: tech
+  era: Classical Era
+  science_cost: 120
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Celestial Navigation
+plunder: Gold
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/harbor.png

@@ -1,0 +1,39 @@
+name: Encampment
+slug: encampment
+buildings:
+- Barracks
+- Basilikoi Paides
+- Stable
+- Ordu
+- Armory
+- Military Academy
+unique_buildings:
+- name: Ikanda
+  country: Zulu
+  rise_and_fall: true
+- name: Thành
+  country: Vietnamese
+  expansion_pack: Vietnam & Kublai Khan Pack
+- name: Basilikoi Paides
+  country: Macedonian
+  expansion_pack: Persia and Macedon Civilization & Scenario Pack
+- name: Ordu
+  country: Mongolian
+  rise_and_fall: true
+effects:
+- Military district. Provides General points.
+- Has a defense value and can fight as the City Center.
+- Land military units appear here when produced or purchased.
+- Cannot be built next to the City Center.
+unlocked_by:
+  name: Bronze Working
+  kind: tech
+  era: Ancient Era
+  science_cost: 80
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Bronze Working
+plunder: Cannot be plundered
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/encampment.png

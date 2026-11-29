@@ -1,0 +1,34 @@
+name: Entertainment Complex
+slug: entertainment-complex
+buildings:
+- Arena
+- Tlachtli
+- Zoo
+- Thermal Bath
+- Stadium
+unique_buildings:
+- name: Street Carnival
+  country: Brazilian
+- name: Hippodrome
+  country: Byzantine
+  expansion_pack: Byzantium & Gaul Pack
+- name: Tlachtli
+  country: Aztec
+- name: Thermal Bath
+  country: Hungarian
+  gathering_storm: true
+effects:
+- Amenity-boosting district. Mutually exclusive with Water Park.
+- +1 Amenity
+- Some district buildings' bonuses extend to each city within 6 tiles.
+unlocked_by:
+  name: Games and Recreation
+  kind: civic
+  era: Classical Era
+  culture_cost: 110
+listed_as_units_governments_by:
+- Games and Recreation
+plunder: Health
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/entertainment-complex.png

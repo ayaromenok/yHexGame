@@ -1,0 +1,24 @@
+name: Aerodrome
+slug: aerodrome
+buildings:
+- Hangar
+- Airport
+effects:
+- Aircraft-building district; required for cities to produce and purchase air units.
+  Cannot be built on Hills.
+- '(Vanilla and R&F) Aircraft Capacity: +4 (+4 more with buildings)'
+- 'GS Aircraft Capacity: +2 (+2 more with buildings)'
+unlocked_by:
+  name: Flight
+  kind: tech
+  era: Modern Era
+  science_cost:
+    vanilla: 1140
+    gathering_storm: 1250
+  in_tech_tree: true
+listed_as_infrastructure_unit_by:
+- Flight
+plunder: Gold
+gathering_storm: false
+rise_and_fall: false
+icon: ./icons/aerodrome.png
