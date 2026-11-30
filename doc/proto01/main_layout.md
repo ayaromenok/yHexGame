@@ -1,4 +1,4 @@
-## 202611300143
+#202611300143
 
 ## Main game layout
 
@@ -17,6 +17,7 @@ Filled with hexagen tiles.
 
  - Buttons for Main map zoom (+/-) and pan (arrows up,down,left,right)
  - map legend
+ - buttons for load/save map
 
 ### Console
 

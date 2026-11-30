@@ -1,3 +1,4 @@
+#202611300215
 
 ## General
 
@@ -5,3 +6,4 @@
  - size 20x20
  - stored in separate text file
  - landscape tiles coded with capital latin chars
+ - first line of map file is prototype version+date in format YYYYMMDDHHMM
